@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <linearGradient id="tangerineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5722" />
+      <stop offset="100%" stop-color="#F97316" />
+    </linearGradient>
+  </defs>
+
+  <rect width="64" height="64" rx="16" fill="#090D16" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#shieldGrad)" stroke-width="2.2" />
+  
+  <path d="M15 24V17A2 2 0 0 1 17 15H24" stroke="url(#glowGrad)" stroke-width="3" stroke-linecap="round" />
+  <path d="M49 24V17A2 2 0 0 0 47 15H40" stroke="url(#glowGrad)" stroke-width="3" stroke-linecap="round" />
+  <path d="M15 40V47A2 2 0 0 0 17 49H24" stroke="url(#glowGrad)" stroke-width="3" stroke-linecap="round" />
+  <path d="M49 40V47A2 2 0 0 1 47 49H40" stroke="url(#glowGrad)" stroke-width="3" stroke-linecap="round" />
+  
+  <circle cx="32" cy="27" r="6.5" fill="#FFFFFF" />
+  <path d="M22 43C22 36.5 26.5 35 32 35C37.5 35 42 36.5 42 43" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+
+  <circle cx="48" cy="48" r="8.5" fill="url(#tangerineGrad)" stroke="#090D16" stroke-width="2.5" />
+  <path d="M45 48L47 50L51 46" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

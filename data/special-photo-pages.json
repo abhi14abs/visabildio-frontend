@@ -1,0 +1,77 @@
+[
+  {
+    "slug": "indian-passport-size-photograph",
+    "title": "Indian Passport Photo Size: Exact Requirements and Free Tool",
+    "metaDescription": "Compare Indian passport photo capture and physical-photo instructions with separate OCI requirements. Check the application location before preparing a file.",
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Indian passport and OCI photo guidance",
+      "url": "https://www.abhivisa.com/indian-passport-size-photograph",
+      "description": "Compare Indian passport photo capture and physical-photo instructions with separate OCI requirements. Check the application location before preparing a file."
+    },
+    "openGraph": {
+      "title": "Indian Passport Photos: Check Your Application Method",
+      "description": "Compare Indian passport photo capture and physical-photo instructions with separate OCI requirements. Check the application location before preparing a file.",
+      "image": "https://res.cloudinary.com/dipzpwbbk/image/upload/v1784690540/in-hero_m4cc8l.webp"
+    },
+    "countryCode": "IN",
+    "heroTitle": "Indian Passport Photos: Check Your Application Method",
+    "heroSubtitle": "Compare passport and OCI instructions before choosing a preset. Automated preparation does not guarantee acceptance.",
+    "documents": [
+      {
+        "id": "in-passport",
+        "label": "Indian Passport",
+        "size": "45 x 35 mm (630 x 810px)",
+        "type": "passport"
+      },
+      {
+        "id": "in-passport-renewal",
+        "label": "Indian Passport Renewal",
+        "size": "45 x 35 mm",
+        "type": "passport"
+      },
+      {
+        "id": "in-oci",
+        "label": "OCI Card",
+        "size": "45 x 35 mm (630 x 810px)",
+        "type": "oci"
+      }
+    ],
+    "contentHtml": "<h2>Passport capture and physical photographs</h2><p>For ordinary PSK or POPSK applications, Passport Seva generally does not require a pasted photo. Other collection methods and exceptions can require a physical photo. Follow <a href=\"https://passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf\">the official application booklet</a> and your appointment instructions.</p><h2>OCI uses a separate square photograph</h2><p>The <a href=\"https://ociservices.gov.in/onlineOCI/onlineOCI/faq\">official OCI FAQ</a> specifies a square image, 200–900 pixels per side and at most 200 KB. Our rectangular passport preset must not be presented as an OCI preset. The existing selector’s OCI label does not establish that the processing output meets those requirements.</p><h2>Use the dedicated passport page for preset details</h2><p><a href=\"/india-passport-photo-editor\">Review the Indian passport preset and its limitations</a>. Its 630 × 810 pixel setting is not a verified universal upload requirement. For overseas applications, confirm the rules with the mission handling your application.</p><p>Checks and previews are free; processed downloads are paid. Retake photos where editing is prohibited. Source review: 6 October 2026.</p>",
+    "faqs": [
+      {
+        "q": "What is the Indian passport size photo dimensions?",
+        "a": "Where a physical photograph is required, Passport Seva specifies a recent colour photograph measuring 45 x 35 mm (4.5 x 3.5 cm). Ordinary applications at PSK or POPSK generally use photograph capture at the centre instead."
+      },
+      {
+        "q": "What is the Indian passport size photo in cm?",
+        "a": "For applications that require a physical photograph, the specified size is 4.5 x 3.5 cm, or 45 x 35 mm. It is a portrait rectangle, not a 2 x 2 inch square."
+      },
+      {
+        "q": "Do I need a photo for an Indian passport application?",
+        "a": "For ordinary passport applications submitted at a Passport Seva Kendra or Post Office Passport Seva Kendra, a printed photograph is generally not required because the photograph is captured at the centre. Certain other application or collection methods may require a 45 x 35 mm photograph."
+      },
+      {
+        "q": "What is the photo size for an Indian passport renewal?",
+        "a": "For ordinary re-issue or renewal applications at PSK or POPSK, the photograph is generally captured at the centre. Where a physical photograph is specifically required, Passport Seva's specified size is 45 x 35 mm (4.5 x 3.5 cm)."
+      },
+      {
+        "q": "Is the Indian passport photo 2 x 2 inches?",
+        "a": "No. You should not use 2 x 2 inches as the general current Indian passport photo requirement. For physical photographs required under Passport Seva instructions, the specified size is 45 x 35 mm (4.5 x 3.5 cm). OCI has a separate square-photo requirement."
+      },
+      {
+        "q": "What is the OCI photo size for India?",
+        "a": "The official OCI portal specifies a square photograph with minimum dimensions of 51 x 51 mm and 80% face coverage. The digital image must be between 200 x 200 and 900 x 900 pixels and no larger than 200 KB."
+      },
+      {
+        "q": "Can I use the same photo for an Indian passport and OCI application?",
+        "a": "Not necessarily. Indian passport and OCI applications have different photo specifications. A physical Indian passport photograph may be 45 x 35 mm where required, while OCI requires a square photograph of at least 51 x 51 mm."
+      },
+      {
+        "q": "Can I convert my photo to Indian passport size online?",
+        "a": "Yes. You can crop a clear front-facing photo to the 45 x 35 mm portrait format when a physical Indian passport photograph is required. If you are applying at PSK or POPSK, check whether you need to bring a printed photograph because the photo is generally captured at the centre."
+      }
+    ]
+  }
+]

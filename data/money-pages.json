@@ -1,0 +1,27 @@
+[
+  {
+    "slug": "digital-visa-photo-specs-2026",
+    "title": "Digital US Visa Photo Specs 2026: DS-160 Size & Requirements Guide",
+    "metaDescription": "Official digital specifications for US visa photo uploads in 2026. 600×600 px size, 240 KB limit, JPEG format, and free instant file check for DS-160.",
+    "h1": "Digital US Visa Photo Specs 2026 (DS-160 Image Requirements)",
+    "h1Subtitle": "Official US Department of State Digital Image Guidelines",
+    "category": "Size & Specs",
+    "updatedAt": "November 14, 2026",
+    "content": "<p>When uploading a photo to the Consular Electronic Application Center (CEAC) for your DS-160 or DS-260 US visa application, the file must satisfy exact digital image specifications. Even a 1-pixel discrepancy or file-size error will cause the online portal to reject your upload. Use this comprehensive 2026 technical guide and free checker to ensure your US visa photo complies on the first attempt.</p><h2>Official Technical Requirements at a Glance</h2><div class='my-6 p-6 bg-slate-900 text-white rounded-2xl'><div class='grid grid-cols-2 md:grid-cols-4 gap-4 text-center'><div><p class='text-xs text-slate-400 font-semibold uppercase'>Dimensions</p><p class='text-lg font-bold'>600×600 to 1200×1200 px</p></div><div><p class='text-xs text-slate-400 font-semibold uppercase'>Max File Size</p><p class='text-lg font-bold'>240 KB</p></div><div><p class='text-xs text-slate-400 font-semibold uppercase'>File Format</p><p class='text-lg font-bold'>JPEG (.jpg)</p></div><div><p class='text-xs text-slate-400 font-semibold uppercase'>Color Space</p><p class='text-lg font-bold'>24-bit sRGB</p></div></div></div><h2>Start with the Free DS-160 File Check</h2><p><a href=\"/us-visa-photo-editor#file-check\" class=\"font-semibold text-blue-600 underline\">Check your DS-160 photo file for free</a> in your browser. It verifies JPEG headers, square dimensions (600–1200px), and the 240 KB file size limit instantly without uploading your photo to any external server.</p><h2>Detailed Digital Requirements Breakdown</h2><ul><li><strong>Aspect Ratio:</strong> Exactly 1:1 (square). Width must equal height.</li><li><strong>Minimum Resolution:</strong> 600 × 600 pixels at 300 DPI.</li><li><strong>Maximum Resolution:</strong> 1200 × 1200 pixels at 300 DPI.</li><li><strong>File Compression:</strong> Compression ratio must not exceed 20:1 to prevent compression artifacts.</li><li><strong>Background:</strong> Plain white or off-white with no shadows or patterns.</li><li><strong>Head Size Ratio:</strong> The head (from chin to top of hair) must occupy between 50% and 69% of the total image height.</li><li><strong>Eye Height:</strong> Eye level must sit between 56% and 69% from the bottom of the image.</li></ul><h2>Troubleshooting Common DS-160 Upload Errors</h2><ul><li><strong>'Photo does not meet minimum dimensions':</strong> Ensure your photo is at least 600×600 pixels. Taking a screenshot of a photo often results in non-square dimensions.</li><li><strong>'File size exceeds 240 KB':</strong> High-resolution phone portraits often exceed 2–5 MB. Use our <a href=\"/passport-photo-online?type=us-visa\">US Visa Photo Maker</a> to compress and crop to exact DS-160 standards without losing biometric clarity.</li><li><strong>'Invalid image format':</strong> Even if renamed to .jpg, PNG or HEIC files will fail internal header inspection. Export directly as JPEG.</li><li><strong>'Glasses detected':</strong> Eyeglasses are prohibited in all US passport and visa photos since 2016.</li></ul><h2>Prepare Your US Visa Photo Online</h2><p>Ready to create a fully compliant digital file? Visit our dedicated <a href=\"/us-visa-photo-editor\" class=\"font-semibold underline\">US Visa Photo Editor</a> or <a href=\"/passport-photo-online?type=us-visa\" class=\"font-semibold underline\">upload your photo to the online maker</a> for automatic biometric framing, background removal, and instant DS-160 export.</p>",
+    "faqs": [
+      {
+        "q": "What is the exact pixel size required for DS-160 photo upload?",
+        "a": "The US Department of State requires a square JPEG image between 600 × 600 pixels and 1200 × 1200 pixels, with a maximum file size of 240 KB in sRGB color space."
+      },
+      {
+        "q": "Can I use a 2x2 inch printed photo for DS-160?",
+        "a": "The online DS-160 portal requires a digital JPEG upload. For your in-person embassy or consulate interview, you may also need to bring two physical 2 × 2 inch (51 × 51 mm) printed photos."
+      },
+      {
+        "q": "Can I wear eyeglasses in a US visa photo?",
+        "a": "No, eyeglasses are strictly banned in US visa and passport photos except for rare, documented medical emergencies."
+      }
+    ],
+    "featuredImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1200"
+  }
+]
