@@ -76,7 +76,7 @@ export default function FooterDe() {
         </div>
 
         <div className="border-t border-slate-800 mt-16 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-medium text-slate-500">
-          <p>&copy; {new Date().getFullYear()} Visabildio. {de.footer.copyright}</p>
+          <p>&copy; {new Date().getFullYear()} visabildio.de. {de.footer.copyright}</p>
           <div className="flex flex-col md:flex-row gap-4 md:gap-6 items-center">
             <p>{de.footer.disclaimer}</p>
             <span dangerouslySetInnerHTML={{ __html: '<!--email_off--><a href="mailto:support@visabildio.de" rel="nofollow" class="hover:text-white transition-colors">support@visabildio.de</a><!--/email_off-->' }} />

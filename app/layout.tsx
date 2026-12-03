@@ -18,10 +18,10 @@ export const metadata: Metadata = {
   description:
     "Erstellen Sie biometrische Passbilder und Visum-Fotos online nach deutschen und internationalen Standards. Kostenlose KI-Prüfung, automatischer Zuschnitt und Druckvorlage.",
 
-  authors: [{ name: "Visabildio Team" }],
-  creator: "Visabildio",
-  applicationName: "Visabildio",
-  publisher: "Visabildio",
+  authors: [{ name: "visabildio.de Team" }],
+  creator: "visabildio.de",
+  applicationName: "visabildio.de",
+  publisher: "visabildio.de",
   robots: {
     index: true,
     follow: true,
@@ -39,21 +39,21 @@ export const metadata: Metadata = {
       { url: "/favicon.ico", sizes: "any" },
     ],
     apple: [
-      { url: "/favicon.svg" },
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
     ],
   },
   openGraph: {
-    title: "Visabildio | Biometrisches Passbild & Visum-Foto Online",
+    title: "visabildio.de | Biometrisches Passbild & Visum-Foto Online",
     description:
       "Biometrische Passbilder, Personalausweis- und Visum-Fotos für Deutschland & 50+ Länder. Kostenlose Prüfung und sofortiger Download.",
     url: "https://visabildio.de/",
-    siteName: "Visabildio",
+    siteName: "visabildio.de",
     images: [
       {
         url: "https://visabildio.de/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Visabildio - Biometrischer Passbild-Generator",
+        alt: "visabildio.de - Biometrischer Passbild-Generator",
       },
     ],
     locale: "de_DE",
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Visabildio | Biometrisches Passbild & Visum-Foto Online",
+    title: "visabildio.de | Biometrisches Passbild & Visum-Foto Online",
     description:
       "Professionelle biometrische Pass- & Visum-Fotos für Deutschland und 50+ Länder. Kostenlose Prüfung & DSGVO-konform.",
     images: ["https://visabildio.de/opengraph-image"],
@@ -79,9 +79,9 @@ const globalSchema = {
     {
       "@type": "Organization",
       "@id": "https://visabildio.de/#organization",
-      name: "Visabildio",
+      name: "visabildio.de",
       url: "https://visabildio.de/",
-      logo: "https://visabildio.de/logo.svg",
+      logo: "https://visabildio.de/logo.png",
       contactPoint: {
         "@type": "ContactPoint",
         contactType: "Customer Support",
@@ -94,7 +94,7 @@ const globalSchema = {
       "@type": "WebSite",
       "@id": "https://visabildio.de/#website",
       url: "https://visabildio.de/",
-      name: "Visabildio",
+      name: "visabildio.de",
       publisher: {
         "@id": "https://visabildio.de/#organization",
       },
@@ -115,7 +115,7 @@ export default function RootLayout({
         <meta name="msvalidate.01" content="1B8797949A3980F0B9FD213BE80F8899" />
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <link rel="alternate icon" href="/favicon.ico" sizes="any" />
-        <link rel="apple-touch-icon" href="/favicon.svg" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet" />

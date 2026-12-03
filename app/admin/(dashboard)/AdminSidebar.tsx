@@ -38,7 +38,7 @@ export default function AdminSidebar({ userEmail }: { userEmail: string }) {
       <div className="md:hidden bg-slate-950 border-b border-slate-800 p-4 flex items-center justify-between z-30 sticky top-0">
         <div className="flex items-center gap-2">
           <span className="w-2.5 h-2.5 rounded-full bg-cyan-400 animate-pulse"></span>
-          <span className="font-black text-white text-base tracking-tight">Visabildio Admin</span>
+          <span className="font-black text-white text-base tracking-tight">visabildio.de Admin</span>
         </div>
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
@@ -71,7 +71,7 @@ export default function AdminSidebar({ userEmail }: { userEmail: string }) {
             </div>
             <div>
               <div className="font-black text-white text-base tracking-tight leading-none">
-                Visabildio
+                visabildio<span className="text-[#FF5722]">.de</span>
               </div>
               <div className="text-[10px] text-slate-400 font-semibold uppercase tracking-wider mt-1">
                 Admin Console

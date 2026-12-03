@@ -47,7 +47,7 @@ export default function Footer() {
     {
       title: "Company & Legal",
       items: [
-        { label: "About Visabildio", href: "/about" },
+        { label: "About visabildio.de", href: "/about" },
         { label: "Editorial Methodology", href: "/editorial-methodology" },
         { label: "Contact Us", href: "/contact" },
         { label: "FAQ", href: "/faq" },
@@ -115,7 +115,7 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="border-t border-slate-900 mt-12 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-          <p>© {currentYear} Visabildio (visabildio.de). All rights reserved.</p>
+          <p>© {currentYear} visabildio.de. All rights reserved.</p>
           <div className="flex items-center gap-6">
             <Link href="/privacy-policy" className="hover:text-slate-400 transition-colors">
               Privacy Policy

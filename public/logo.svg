@@ -1,47 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" fill="none">
   <defs>
-    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#4F46E5" />
-      <stop offset="100%" stop-color="#7C3AED" />
+    <linearGradient id="vbBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="100%" stop-color="#171C36" />
     </linearGradient>
-    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#06B6D4" />
+    <linearGradient id="vbBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#4338CA" />
+    </linearGradient>
+    <linearGradient id="vbCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" />
       <stop offset="100%" stop-color="#3B82F6" />
     </linearGradient>
-    <linearGradient id="tangerineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="vbTangerine" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FF5722" />
       <stop offset="100%" stop-color="#F97316" />
     </linearGradient>
   </defs>
 
-  <!-- Biometric Shield Emblem -->
-  <g transform="translate(4, 4)">
-    <rect width="56" height="56" rx="16" fill="#090D16" />
-    <rect x="1" y="1" width="54" height="54" rx="15" stroke="url(#shieldGrad)" stroke-width="1.8" />
-    
-    <!-- Biometric Corner Viewfinder Brackets -->
-    <path d="M14 21V16A2 2 0 0 1 16 14H21" stroke="url(#glowGrad)" stroke-width="2.5" stroke-linecap="round" />
-    <path d="M42 21V16A2 2 0 0 0 40 14H35" stroke="url(#glowGrad)" stroke-width="2.5" stroke-linecap="round" />
-    <path d="M14 35V40A2 2 0 0 0 16 42H21" stroke="url(#glowGrad)" stroke-width="2.5" stroke-linecap="round" />
-    <path d="M42 35V40A2 2 0 0 1 40 42H35" stroke="url(#glowGrad)" stroke-width="2.5" stroke-linecap="round" />
-    
-    <!-- Biometric Face / Person -->
-    <circle cx="28" cy="24" r="5.5" fill="#FFFFFF" />
-    <path d="M20 38C20 32.5 23.5 31 28 31C32.5 31 36 32.5 36 38" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
-
-    <!-- Radiant Sunset Tangerine Acceptance Badge -->
-    <circle cx="43" cy="43" r="7.5" fill="url(#tangerineGrad)" stroke="#090D16" stroke-width="2.2" />
-    <path d="M40 43L42 45L46 41" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Biometric Studio Emblem -->
+  <g transform="translate(4, 4) scale(0.875)">
+    <rect width="64" height="64" rx="16" fill="url(#vbBg)" />
+    <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#vbBorder)" stroke-width="2.4" />
+    <path d="M13 22V15.5A2.5 2.5 0 0 1 15.5 13H22" stroke="url(#vbCyan)" stroke-width="3.6" stroke-linecap="round" />
+    <path d="M51 22V15.5A2.5 2.5 0 0 0 48.5 13H42" stroke="url(#vbCyan)" stroke-width="3.6" stroke-linecap="round" />
+    <path d="M13 42V48.5A2.5 2.5 0 0 0 15.5 51H22" stroke="url(#vbCyan)" stroke-width="3.6" stroke-linecap="round" />
+    <path d="M51 42V48.5A2.5 2.5 0 0 1 48.5 51H42" stroke="url(#vbCyan)" stroke-width="3.6" stroke-linecap="round" />
+    <circle cx="32" cy="24.5" r="7" fill="#FFFFFF" />
+    <path d="M19.5 45.5C19.5 37.8 25 34.5 32 34.5C39 34.5 44.5 37.8 44.5 45.5C44.5 46.6 43.6 47.5 42.5 47.5H21.5C20.4 47.5 19.5 46.6 19.5 45.5Z" fill="#FFFFFF" />
+    <circle cx="48.5" cy="48.5" r="10.5" fill="url(#vbTangerine)" stroke="#090D16" stroke-width="3" />
+    <path d="M44.5 48.5L47.2 51.2L52.8 45.6" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
   </g>
 
-  <!-- Typography -->
-  <g transform="translate(70, 40)">
-    <text font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="29" font-weight="850" letter-spacing="-0.8px">
-      <tspan fill="#090D16">Abhi</tspan>
-      <tspan fill="url(#tangerineGrad)">Visa</tspan>
+  <!-- Domain Wordmark -->
+  <g transform="translate(72, 39)">
+    <text font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="850" letter-spacing="-0.8px">
+      <tspan fill="#090D16">visabildio</tspan><tspan fill="url(#vbTangerine)">.de</tspan>
     </text>
-    <rect x="0" y="8" width="138" height="2.5" rx="1.25" fill="url(#shieldGrad)" opacity="0.9" />
-    <text x="1" y="20" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="750" letter-spacing="1.8px" fill="#64748B">
+    <rect x="0" y="8" width="166" height="2.5" rx="1.25" fill="url(#vbBorder)" opacity="0.9" />
+    <text x="1" y="21" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="750" letter-spacing="1.7px" fill="#64748B">
       AI PASSPORT &amp; VISA
     </text>
   </g>
