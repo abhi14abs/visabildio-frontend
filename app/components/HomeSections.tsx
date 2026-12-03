@@ -28,10 +28,10 @@ export default function HomeSections({ basePrice = 4.99 }: { basePrice?: number;
       {/* Format value strip */}
       <div className="studio-format-strip">
         <div className="studio-wrap">
-          <span>ONE PHOTO. MULTIPLE OFFICIAL FORMATS.</span>
-          <span><FileImage size={18} /> High-Res Digital (300 DPI)</span>
-          <span><Printer size={18} /> Printable 4×6″ Sheet</span>
-          <span><Globe2 size={18} /> 70+ Official Country Specs</span>
+          <span>EIN FOTO. ALLE OFFIZIELLEN FORMATE.</span>
+          <span><FileImage size={18} /> Hochauflösend (300 DPI)</span>
+          <span><Printer size={18} /> Druckfertige 4×6″-Vorlage</span>
+          <span><Globe2 size={18} /> 70+ Länder-Standards</span>
         </div>
       </div>
 
@@ -47,30 +47,30 @@ export default function HomeSections({ basePrice = 4.99 }: { basePrice?: number;
         <div className="studio-section-heading">
           <div>
             <p className="studio-eyebrow">
-              <span></span> FAST &amp; EFFORTLESS PROCESS
+              <span></span> SCHNELL &amp; UNKOMPLIZIERT
             </p>
-            <h2>How to make your<br />passport or visa photo.</h2>
+            <h2>So erstellen Sie Ihr<br />biometrisches Passbild.</h2>
           </div>
           <p>
-            No trips to the pharmacy. No waiting in line. Follow three simple steps from the comfort of your home.
+            Kein Weg zum Fotostudio. Keine Wartezeit. In drei einfachen Schritten bequem von zu Hause.
           </p>
         </div>
         <div className="studio-steps">
           {[
             {
               icon: Upload,
-              title: "1. Select country & upload",
-              body: "Choose your destination document from 70+ supported specs. Take a selfie on your phone or upload an existing portrait."
+              title: "1. Dokument wählen & hochladen",
+              body: "Wählen Sie Ihr Zielland aus über 70 Standards (z. B. Deutschland 35×45 mm). Nehmen Sie ein Foto auf oder laden Sie ein Porträt hoch."
             },
             {
               icon: ScanFace,
-              title: "2. Instant AI biometric processing",
-              body: "Our AI model removes the background, aligns your eyes, ensures 50–69% head height ratio, and checks compliance automatically."
+              title: "2. Automatische KI-Prüfung",
+              body: "Unsere KI entfernt den Hintergrund, richtet die Augenlinie aus, prüft die 70–80 % Gesichtshöhe und validiert alle Biometrie-Regeln."
             },
             {
               icon: Download,
-              title: "3. Preview & instant download",
-              body: "Inspect your compliant biometric photo for free. Pay a fixed one-time fee to download your single JPEG and 4×6″ printable sheet."
+              title: "3. Vorschau & sofortiger Download",
+              body: "Prüfen Sie Ihr fertiges Passbild kostenlos in der Vorschau. Laden Sie anschließend das hochauflösende JPEG und die 4×6″-Druckvorlage herunter."
             },
           ].map(({ icon: Icon, title, body }, i) => (
             <article key={title} className="studio-step">

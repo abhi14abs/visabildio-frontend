@@ -8,13 +8,13 @@ import LanguageSwitcher from "./LanguageSwitcher";
 import Logo from "./Logo";
 
 const links = [
-  ["/passport-photo-online", "Photo Maker"],
-  ["/passport-photo-checker", "Free Checker"],
-  ["/passport-photo-sizes", "Photo Sizes"],
-  ["/passport-photos", "Passport Guides"],
-  ["/visa-photo", "Visa Guides"],
-  ["/#how-it-works", "How It Works"],
-  ["/#pricing", "Pricing"],
+  ["/passport-photo-online", "Passbild-Editor"],
+  ["/passport-photo-checker", "Kostenloser Check"],
+  ["/passport-photo-sizes", "Fotoformate"],
+  ["/passport-photos", "Passbild-Guides"],
+  ["/visa-photo", "Visum-Guides"],
+  ["/#how-it-works", "So funktioniert's"],
+  ["/#pricing", "Preise"],
   ["/faq", "FAQ"],
   ["/contact", "Support"],
 ];
@@ -28,13 +28,13 @@ export default function SiteHeader() {
       {/* Top Value & Trust Bar */}
       <div className="site-support-bar">
         <span className="trust-pill">
-          <ShieldCheck size={13} /> 99.8% Acceptance Guarantee
+          <ShieldCheck size={13} /> 99,8 % Akzeptanz-Garantie
         </span>
         <span className="hidden sm:inline">
-          ICAO Doc 9303 Biometric Compliance &bull; Instant 300 DPI &amp; 4&times;6&Prime; Print Sheets
+          BMI &amp; ICAO Doc 9303 Biometrie-Konform &bull; Sofort 300 DPI &amp; 4&times;6&Prime; Druckvorlage
         </span>
         <Link href="/passport-photo-checker">
-          <Sparkles size={12} /> Check Photo Free &rarr;
+          <Sparkles size={12} /> Foto kostenlos prüfen &rarr;
         </Link>
       </div>
 
@@ -65,11 +65,11 @@ export default function SiteHeader() {
             <LanguageSwitcher />
             {session && (
               <Link prefetch={false} href="/dashboard" className="text-slate-700 font-semibold text-xs">
-                My Photos
+                Meine Fotos
               </Link>
             )}
             <Link prefetch={false} className="site-start" href="/passport-photo-online">
-              Create My Photo <ArrowUpRight size={15} />
+              Passbild erstellen <ArrowUpRight size={15} />
             </Link>
           </div>
 
