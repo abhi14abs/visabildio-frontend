@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { SITE_URL, isPrivatePath } from "./lib/seo";
 export function middleware(req: NextRequest) {
-  if (req.nextUrl.hostname === "abhivisa.com") {
+  if (req.nextUrl.hostname === "visabildio.de") {
     return NextResponse.redirect(`${SITE_URL}${req.nextUrl.pathname}${req.nextUrl.search}`, 308);
   }
   const response = NextResponse.next();

@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-const origin = process.env.SEO_TEST_ORIGIN || 'https://www.abhivisa.com';
+const origin = process.env.SEO_TEST_ORIGIN || 'https://visabildio.de';
 const paths = ['/robots.txt', '/sitemap.xml', '/passport-photo-country-guide', '/us-passport-photo-editor', '/us-visa-photo-editor', '/uk-passport-photo-editor', '/uk-passport-size-photo-maker', '/australia-passport-photo-editor', '/australian-passport-photo-checker', '/germany-passport-photo-editor', '/france-passport-photo-editor', '/schengen-visa-photo-editor', '/passport-photo-online', '/passport-photos', '/visa-photo', '/america-visa-size-photo'];
 const results = [];
 for (let i = 0; i < paths.length; i += 4) {

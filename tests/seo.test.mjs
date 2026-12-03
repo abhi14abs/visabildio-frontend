@@ -82,14 +82,14 @@ test('reviewed country guides have working actions and distinct on-domain assets
   assert.equal(new Set(guides.map(([,g])=>g.image)).size,guides.length);
   for (const [slug,guide] of guides) {
     assert.ok(getRouteBySlug(slug),slug);
-    assert.ok(guide.title.includes('AbhiVisa'),slug);
+    assert.ok(guide.title.includes('Visabildio'),slug);
     assert.ok(fs.existsSync('public'+guide.image),guide.image);
     assert.ok(guide.sources.length>0,slug);
     for(const section of guide.sections) if(section.source!==undefined) assert.ok(guide.sources[section.source],slug);
     for(const action of guide.next){
-      const pathname = new URL(action.href,'https://www.abhivisa.com').pathname;
+      const pathname = new URL(action.href,'https://visabildio.de').pathname;
       assert.ok(getRouteBySlug(pathname.slice(1)) || fs.existsSync(`app${pathname}/page.tsx`),action.href);
-      assert.ok(!action.href.includes('abhivisa.com'));
+      assert.ok(!action.href.includes('visabildio.de'));
     }
   }
   for(const slug of ['south-africa-visa-photo-editor','chile-visa-photo-editor']){

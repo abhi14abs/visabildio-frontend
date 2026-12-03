@@ -19,7 +19,7 @@ Browser reports cannot confirm payment or overwrite gateway-confirmed outcomes. 
 
 ## Contact protection and delivery
 
-Required: email, issue category and a 10–1,500 character message. Reference is optional. No attachments or customer auto-response email. Notifications go only to `support@abhivisa.com`; validated customer email is Reply-To. Message content is plain text. Requests are saved before notification, including provider failures, and visible to authenticated administrators.
+Required: email, issue category and a 10–1,500 character message. Reference is optional. No attachments or customer auto-response email. Notifications go only to `support@visabildio.de`; validated customer email is Reply-To. Message content is plain text. Requests are saved before notification, including provider failures, and visible to authenticated administrators.
 
 Server-side Turnstile verification validates success, hostname and `contact` action. Missing configuration, verification outages and database failures fail closed. Origin validation, bounded JSON parsing and a honeypot provide additional checks. MongoDB `_id` uniqueness makes cooldown reservations atomic across instances. Separate HMAC keys limit both IP and normalized email to one submission per rolling five-minute window; failures also consume the window. A three-second pre-verification throttle limits rapid challenge requests. TTL removes expired keys but does not determine cooldown correctness.
 
@@ -30,9 +30,9 @@ Diagnostic/support collections have 90-day TTL indexes. Deletion is asynchronous
 ## Configuration before any approved release
 
 1. Create a Cloudflare Turnstile widget restricted to the production hostname. Configure `NEXT_PUBLIC_TURNSTILE_SITE_KEY` and server-only `TURNSTILE_SECRET_KEY`; rebuild for the public key. Do not use test keys in production.
-2. Keep `NEXT_PUBLIC_APP_URL=https://www.abhivisa.com`. Configure a random `CONTACT_RATE_LIMIT_SECRET` (or the existing NEXTAUTH_SECRET fallback). Confirm Vercel supplies `VERCEL=1` and its sanitized forwarded IP.
+2. Keep `NEXT_PUBLIC_APP_URL=https://visabildio.de`. Configure a random `CONTACT_RATE_LIMIT_SECRET` (or the existing NEXTAUTH_SECRET fallback). Confirm Vercel supplies `VERCEL=1` and its sanitized forwarded IP.
 3. Confirm MongoDB connection and create/verify the CheckoutAttempt, SupportRequest and RequestLimit indexes. Do not disable unique/TTL index provisioning without creating these indexes separately.
-4. Confirm Resend sender configuration and that `support@abhivisa.com` is monitored. Contact requests use this fixed recipient. No real email was sent during local verification.
+4. Confirm Resend sender configuration and that `support@visabildio.de` is monitored. Contact requests use this fixed recipient. No real email was sent during local verification.
 5. In the matching Razorpay live/test dashboard, verify webhook URL `/api/webhooks/razorpay`, signing secret, and subscriptions for `payment.failed`, `payment.captured`, and `order.paid`. No live merchant configuration was changed or inspected.
 6. Run test-mode payments and Turnstile/Resend staging checks before enabling for customers. This local review uses isolated mocks, not real payments or customer records.
 

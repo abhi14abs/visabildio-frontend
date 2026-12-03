@@ -2,7 +2,7 @@
 
 ## Findings and changes
 
-The supplied AbhiVisa_Test_Cases.xlsx contains 108 scenarios, all Not Run. Its four issue-register entries are observations or reports, not proof that all scenarios failed.
+The supplied Visabildio_Test_Cases.xlsx contains 108 scenarios, all Not Run. Its four issue-register entries are observations or reports, not proof that all scenarios failed.
 
 - PPV-ISSUE-01: replaced the online checker's contradictory “No Images Stored” claim with a storage-policy reference. This is a copy correction, not verification of deletion/retention infrastructure.
 - PPV-ISSUE-02: reproduced `TypeError: eyePct.toFixed is not a function` when rendering older records with string measurements. Normalize finite measurements before formatting. The existing recovery loader had been committed without the page that used it; connect it, remove the preview's server auth/database dependency, and provide application/root error recovery. The screenshot's digest 3983905594 cannot be conclusively attributed without Vercel logs from the incident.

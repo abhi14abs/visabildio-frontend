@@ -22,7 +22,7 @@ const BlogSchema = new Schema(
     },
     author: {
       type: String,
-      default: "AbhiVisa Team",
+      default: "Visabildio Team",
     },
     content: {
       type: String, // HTML Content

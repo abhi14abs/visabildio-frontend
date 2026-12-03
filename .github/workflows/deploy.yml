@@ -25,7 +25,7 @@ jobs:
             set -e
 
             echo "📂 Go to project"
-            cd ~/apps/abhivisa
+            cd ~/apps/Visabildio
 
             echo "📥 Pull latest code"
             git fetch origin
@@ -41,7 +41,7 @@ jobs:
             test -f .next/BUILD_ID
 
             echo "🔄 Restart PM2"
-            pm2 restart abhivisa --update-env
+            pm2 restart Visabildio --update-env
             pm2 save
 
             echo "🌐 Verify application"

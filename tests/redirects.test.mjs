@@ -9,10 +9,10 @@ test('aliases and legacy silos land directly on the canonical HTTPS destination'
     { source: '/photo/:slug', destination: '/:slug', permanent: true },
   ]);
   for (const path of ['/old', '/intermediate', '/photo/old', '/visa-photo/old']) {
-    assert.equal(result.find(r => r.source === path).destination, 'https://www.abhivisa.com/final');
+    assert.equal(result.find(r => r.source === path).destination, 'https://visabildio.de/final');
   }
   assert.ok(result.findIndex(r => r.source === '/photo/old') < result.findIndex(r => r.source === '/photo/:slug'));
-  assert.equal(result.find(r => r.source === '/photo/:slug').destination, 'https://www.abhivisa.com/:slug');
+  assert.equal(result.find(r => r.source === '/photo/:slug').destination, 'https://visabildio.de/:slug');
 });
 
 test('configuration fails instead of publishing a redirect cycle', () => {

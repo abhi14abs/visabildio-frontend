@@ -4,9 +4,9 @@ Active source: `frontend/`. No production deployment was performed.
 
 ## Verified findings
 
-A read-only crawl of all 217 URLs in the live sitemap found zero HTML anchor links to abhivisa.com or its subdomains. All 217 returned HTTP 200, a matching canonical, a title and description, and no detected robots noindex. The application/content source scan also found no abhivisa.com references. This does not audit incoming links on other websites, authenticated screens, or pages missing from the sitemap. No links were removed because none were found in that scope.
+A read-only crawl of all 217 URLs in the live sitemap found zero HTML anchor links to visabildio.de or its subdomains. All 217 returned HTTP 200, a matching canonical, a title and description, and no detected robots noindex. The application/content source scan also found no visabildio.de references. This does not audit incoming links on other websites, authenticated screens, or pages missing from the sitemap. No links were removed because none were found in that scope.
 
-The live audit found 20 titles repeating the AbhiVisa brand. The root metadata template now leaves each page's complete title intact instead of adding another brand suffix. Pages with unbranded titles keep their descriptive titles.
+The live audit found 20 titles repeating the Visabildio brand. The root metadata template now leaves each page's complete title intact instead of adding another brand suffix. Pages with unbranded titles keep their descriptive titles.
 
 Blog FAQ parsing previously removed an entire FAQ section even when none of its markup could be extracted. Unrecognized FAQ sections now remain visible. Existing recognized FAQ extraction is unchanged. Two regression cases cover content preservation and successful extraction with subsequent sections retained.
 

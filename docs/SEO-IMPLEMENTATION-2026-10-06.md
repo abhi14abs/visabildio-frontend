@@ -1,4 +1,4 @@
-# AbhiVisa implementation and verification — 6 October 2026
+# Visabildio implementation and verification — 6 October 2026
 
 The active source is `frontend/` and `backend/`, as confirmed by `DELIVERY.md`, the application structure, and package scripts. `delivery/`, `publish-frontend/`, `publish-backend/`, and ZIP archives are older copies and were not overwritten. No deployment, push, purchase, external-account change, or customer-photo inspection occurred.
 
@@ -26,13 +26,13 @@ The repository is an unborn `master` branch with all project files untracked and
 | Local JSON changes could be hidden by MongoDB content | `lib/blog-posts.ts`, `lib/reviewed-blog-content.ts`, blog article | Dated corrections apply to existing published local/DB records; a later CMS edit supersedes them. Publication dates preserved; corrected modification dates flow to article markup and sitemap. |
 | Privacy and accuracy promises contradicted actual server/storage code | About, checkers, privacy and data-security pages, shared components | Explain server processing and Cloudinary storage. Retention is a cleanup intention requiring successful operations; no immediate-deletion, browser-only, accuracy certification, or universal acceptance claim. |
 | Static ratings, applicant counts and testimonials had no supporting provenance | Shared checker; UK, Canada and German pages | Remove the displayed ratings/counts, German acceptance statistic, and unverified German testimonials. No fabricated review markup added. |
-| German guides overlapped and confused appearance with authorized digital submission | Two German Markdown guides | Keep URLs with distinct roles: visible photo requirements vs capture/transmission workflow. Cross-link them and use official sources. No claim of provider registration for AbhiVisa. |
+| German guides overlapped and confused appearance with authorized digital submission | Two German Markdown guides | Keep URLs with distinct roles: visible photo requirements vs capture/transmission workflow. Cross-link them and use official sources. No claim of provider registration for Visabildio. |
 | London guide made unsupported local/workflow claims | `content/uk/create-passport-photos-london.md` | Explain London submission choices without invented local businesses or prices. Preserve existing passport preset; distinguish photo-code, digital and printed submission. |
 | India content made universal digital claims and contained broken citation artifacts | Country/special JSON | Explain PSK/POPSK and other collection methods; label 630×810 as the current tool setting with unverified universal applicability. Distinguish square OCI requirements; remove citation placeholders. Existing OCI selector does not establish correct output. |
 | A successful sitemap URL lacked its own canonical and metadata | `/de/fuehrerschein-foto` | Add a distinct German title, description and self-canonical. Its broader legal/fee content is not certified by this metadata fix. |
 | Analytics endpoint accepted arbitrary metadata and preview URLs | `lib/analytics-payload.ts`, API; tracker lifecycle | Allow only existing event types, discard arbitrary metadata, strip query strings and preview IDs, validate session IDs, and remove duplicate query-driven page views and a leaked listener. No new tracking or consent assumptions. |
 
-The preferred host remains `https://www.abhivisa.com`. Existing apex redirects, private-page headers, crawlable directory links, and stable-date sitemap behavior were already present. The homepage canonical with and without a trailing slash denotes the same root URL; the test now compares normalized URLs. No new canonical-to-homepage rules, country mass deletion, or mass noindex was introduced.
+The preferred host remains `https://visabildio.de`. Existing apex redirects, private-page headers, crawlable directory links, and stable-date sitemap behavior were already present. The homepage canonical with and without a trailing slash denotes the same root URL; the test now compares normalized URLs. No new canonical-to-homepage rules, country mass deletion, or mass noindex was introduced.
 
 ## URL decisions
 
@@ -109,4 +109,4 @@ Production-only follow-up:
 - [ICAO publications](https://www.icao.int/icao-trip/publications)
 - [Passport Seva booklet](https://passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf), [re-issue instructions](https://www.passportindia.gov.in/psp/ApplyReissue), [OCI FAQ](https://ociservices.gov.in/onlineOCI/onlineOCI/faq)
 
-The Bern mission page could not be retrieved, and the Wellington page did not establish the universal digital claims in the old copy. Those claims were replaced with explicit uncertainty. Failure by a research fetch tool is not evidence that Googlebot cannot access AbhiVisa.
+The Bern mission page could not be retrieved, and the Wellington page did not establish the universal digital claims in the old copy. Those claims were replaced with explicit uncertainty. Failure by a research fetch tool is not evidence that Googlebot cannot access Visabildio.

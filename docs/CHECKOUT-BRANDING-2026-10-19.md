@@ -4,7 +4,7 @@ Removed fixed checkout colour and logo from standard and expert checkout, allowi
 
 Validation: all 44 existing tests and the production build pass.
 
-The public expert-checkout JavaScript served by abhivisa.com uses Standard Checkout and does not include a special PayPal enablement option. Its completed customer checkout was not accessed. The user reports PayPal appears inside its INR Razorpay popup.
+The public expert-checkout JavaScript served by visabildio.de uses Standard Checkout and does not include a special PayPal enablement option. Its completed customer checkout was not accessed. The user reports PayPal appears inside its INR Razorpay popup.
 
 Razorpay documents PayPal currency conversion for INR orders, while its FAQ also says PayPal requires non-INR currency. The supplied merchant screenshot confirms PayPal activation but states international currencies only. This discrepancy requires account-specific confirmation; INR alone is not a conclusive diagnosis.
 
@@ -14,7 +14,7 @@ Outstanding checks in the live Razorpay account:
 - Ask Razorpay to confirm PayPal INR currency conversion and method eligibility for this merchant account. International-card rejection is a separate account status and is not changed by this release.
 
 Suggested support request (not sent):
-"PayPal is Activated for our live merchant account, but does not appear in Standard Checkout on abhivisa.com for INR orders. Please confirm whether PayPal INR-to-supported-currency conversion is enabled for our MID and whether the default Payment Configuration or an account eligibility rule excludes PayPal. Please also confirm availability for USD, GBP, EUR and AUD orders. Our integration does not supply payment-method filters."
+"PayPal is Activated for our live merchant account, but does not appear in Standard Checkout on visabildio.de for INR orders. Please confirm whether PayPal INR-to-supported-currency conversion is enabled for our MID and whether the default Payment Configuration or an account eligibility rule excludes PayPal. Please also confirm availability for USD, GBP, EUR and AUD orders. Our integration does not supply payment-method filters."
 
 References:
 - https://razorpay.com/docs/payments/payment-methods/wallets/paypal/

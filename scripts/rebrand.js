@@ -37,17 +37,17 @@ for (const filePath of files) {
 
   // Replacements in order of specificity
   content = content
-    .replace(/https:\/\/www\.abhivisa\.com/g, 'https://www.abhivisa.com')
-    .replace(/https:\/\/abhivisa\.com/g, 'https://www.abhivisa.com')
-    .replace(/http:\/\/www\.abhivisa\.com/g, 'https://www.abhivisa.com')
-    .replace(/http:\/\/abhivisa\.com/g, 'https://www.abhivisa.com')
-    .replace(/www\.abhivisa\.com/g, 'www.abhivisa.com')
-    .replace(/support@abhivisa\.com/g, 'support@abhivisa.com')
-    .replace(/admin@abhivisa\.com/g, 'admin@abhivisa.com')
-    .replace(/abhivisa\.com/g, 'abhivisa.com')
-    .replace(/AbhiVisaport/g, 'AbhiVisa')
-    .replace(/ABHIVISAPORT/g, 'ABHIVISA')
-    .replace(/abhivisa/g, 'abhivisa');
+    .replace(/https:\/\/www\.Visabildio\.com/g, 'https://visabildio.de')
+    .replace(/https:\/\/Visabildio\.com/g, 'https://visabildio.de')
+    .replace(/http:\/\/www\.Visabildio\.com/g, 'https://visabildio.de')
+    .replace(/http:\/\/Visabildio\.com/g, 'https://visabildio.de')
+    .replace(/www\.Visabildio\.com/g, 'www.visabildio.de')
+    .replace(/support@Visabildio\.com/g, 'support@visabildio.de')
+    .replace(/admin@Visabildio\.com/g, 'admin@visabildio.de')
+    .replace(/Visabildio\.com/g, 'visabildio.de')
+    .replace(/Visabildioport/g, 'Visabildio')
+    .replace(/VisabildioPORT/g, 'Visabildio')
+    .replace(/Visabildio/g, 'Visabildio');
 
   if (content !== original) {
     fs.writeFileSync(filePath, content, 'utf8');

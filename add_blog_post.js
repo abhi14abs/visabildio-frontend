@@ -11,7 +11,7 @@ const newPost = {
   "title": "UK Visa Photo Requirements: Every Visa Type Explained (Student, Tourist, Spouse)",
   "description": "Official 2026 breakdown of UK visa photo requirements by category — student visa, Standard Visitor (tourist) visa, spouse/family visa, and ETA. Covers the 600×750px digital standard, biometric enrolment at Visa Application Centres, the UK Immigration: ID Check app, and what applicants from India and other countries need to know. Sourced from gov.uk and UK Visas and Immigration (UKVI) policy guidance.",
   "date": "2026-06-16",
-  "author": "AbhiVisa Team",
+  "author": "Visabildio Team",
   // Replace with your own uploaded/branded image — placeholder follows your existing Cloudinary naming pattern
   "featuredImage": "https://res.cloudinary.com/dipzpwbbk/image/upload/v1781650000/uk-visa-photo-requirements-by-type_placeholder.webp",
 
@@ -63,10 +63,10 @@ const newPost = {
       <p class="text-lg font-semibold text-gray-800 mb-2">Check Your UK Visa Photo Before You Apply</p>
       <p class="text-gray-600 mb-4 text-sm">Verify your photo against the UKVI 2026 standard: 600×750px minimum, plain neutral background, no glare, correct framing — whether you're applying for a student, tourist, spouse, or ETA route.</p>
       <div class="flex flex-col sm:flex-row gap-4 justify-center">
-        <a href="https://www.abhivisa.com/passport-photo-online?type=uk-visa" class="px-6 py-3 rounded-lg bg-black text-white font-medium hover:bg-gray-800 transition duration-200 shadow">Check My UK Visa Photo</a>
+        <a href="https://visabildio.de/passport-photo-online?type=uk-visa" class="px-6 py-3 rounded-lg bg-black text-white font-medium hover:bg-gray-800 transition duration-200 shadow">Check My UK Visa Photo</a>
         <a href="https://www.gov.uk/government/publications/biometric-information/biometric-information-enrolment-accessible" target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-lg border border-gray-800 text-gray-800 font-medium hover:bg-gray-100 transition duration-200">Read Official UKVI Guidance →</a>
       </div>
-      <p class="mt-4 text-sm text-gray-500">Powered by <a href="https://www.abhivisa.com" class="text-gray-700 hover:underline font-medium">AbhiVisa</a></p>
+      <p class="mt-4 text-sm text-gray-500">Powered by <a href="https://visabildio.de" class="text-gray-700 hover:underline font-medium">Visabildio</a></p>
     </div>
 
     <!--
@@ -84,6 +84,6 @@ fs.writeFileSync(dataPath, JSON.stringify(posts, null, 4), "utf8");
 console.log("Successfully added UK visa photo requirements by visa type blog post.");
 
 // Trigger IndexNow Ping
-const siteUrl = "https://www.abhivisa.com";
+const siteUrl = "https://visabildio.de";
 const postUrl = `${siteUrl}/blog/${newPost.slug}`;
 pingIndexNow([postUrl, siteUrl]);

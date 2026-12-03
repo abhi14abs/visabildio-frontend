@@ -7,7 +7,7 @@ const __dirname = path.dirname(__filename);
 
 const NEXT_SERVER_DIR = path.join(__dirname, '../.next/server/app');
 const SITEMAP_PATH = path.join(__dirname, '../public/sitemap.xml');
-const BASE_URL = 'https://www.abhivisa.com';
+const BASE_URL = 'https://visabildio.de';
 
 const ROUTE_EQUIVALENTS = [
   // Homepages

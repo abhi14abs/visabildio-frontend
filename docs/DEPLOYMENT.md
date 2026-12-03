@@ -16,7 +16,7 @@ Deploy the backend change separately. The noindex middleware does not alter imag
 
 ## Public checks after deployment
 
-- Apex redirects to `https://www.abhivisa.com` with the original path and query preserved. Check Vercel domain redirects for loops before changing them.
+- Apex redirects to `https://visabildio.de` with the original path and query preserved. Check Vercel domain redirects for loops before changing them.
 - Public pages return 200 and a single correct canonical. A nonsense URL returns 404.
 - `/sitemap.xml` is XML containing only public canonical pages. `/robots.txt` points to it.
 - `/de/ratgeber/<existing-slug>` redirects permanently to `/de/guides/<existing-slug>`.

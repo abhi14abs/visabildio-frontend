@@ -30,17 +30,17 @@ function protection(env = {}, limiter = {}) {
 }
 test('IP identity uses Vercel sanitized header only; arbitrary public hosts fall back safely', () => {
   const p = protection({ VERCEL: '1' });
-  assert.equal(p.clientAddress(new Request('https://www.abhivisa.com/api/contact', { headers: { 'x-forwarded-for': '203.0.113.8', 'x-real-ip': '1.2.3.4' } })), '203.0.113.8');
-  assert.equal(p.clientAddress(new Request('https://www.abhivisa.com/api/contact')), 'vercel-client');
+  assert.equal(p.clientAddress(new Request('https://visabildio.de/api/contact', { headers: { 'x-forwarded-for': '203.0.113.8', 'x-real-ip': '1.2.3.4' } })), '203.0.113.8');
+  assert.equal(p.clientAddress(new Request('https://visabildio.de/api/contact')), 'vercel-client');
   assert.equal(protection().clientAddress(new Request('https://untrusted.example/api/contact', { headers: { 'x-forwarded-for': '1.2.3.4' } })), '1.2.3.4');
 });
 test('origin and streamed body checks reject cross-site requests, arrays, and oversized messages', async () => {
-  const p = protection({ NEXT_PUBLIC_APP_URL: 'https://www.abhivisa.com' });
-  assert.equal(p.sameOrigin(new Request('https://www.abhivisa.com/api/contact', { headers: { origin: 'https://evil.example' } })), false);
-  assert.equal(p.sameOrigin(new Request('https://www.abhivisa.com/api/contact', { headers: { origin: 'https://www.abhivisa.com' } })), true);
-  assert.equal(p.sameOrigin(new Request('https://www.abhivisa.com/api/contact', { headers: { origin: 'null', referer: 'https://www.abhivisa.com/preview/123' } })), true);
-  assert.equal(p.sameOrigin(new Request('https://www.abhivisa.com/api/contact', { headers: { 'sec-fetch-site': 'same-origin' } })), true);
-  assert.equal(p.sameOrigin(new Request('https://www.abhivisa.com/api/contact', { headers: { origin: 'https://www.abhivisa.com', 'x-forwarded-host': 'www.abhivisa.com, cdn.example.com' } })), true);
+  const p = protection({ NEXT_PUBLIC_APP_URL: 'https://visabildio.de' });
+  assert.equal(p.sameOrigin(new Request('https://visabildio.de/api/contact', { headers: { origin: 'https://evil.example' } })), false);
+  assert.equal(p.sameOrigin(new Request('https://visabildio.de/api/contact', { headers: { origin: 'https://visabildio.de' } })), true);
+  assert.equal(p.sameOrigin(new Request('https://visabildio.de/api/contact', { headers: { origin: 'null', referer: 'https://visabildio.de/preview/123' } })), true);
+  assert.equal(p.sameOrigin(new Request('https://visabildio.de/api/contact', { headers: { 'sec-fetch-site': 'same-origin' } })), true);
+  assert.equal(p.sameOrigin(new Request('https://visabildio.de/api/contact', { headers: { origin: 'https://visabildio.de', 'x-forwarded-host': 'www.visabildio.de, cdn.example.com' } })), true);
   for (const body of ['[]', JSON.stringify({ message: 'x'.repeat(9000) })]) await assert.rejects(() => p.smallJson(new Request('https://site.test', { method: 'POST', headers: { 'content-type': 'application/json' }, body })));
 });
 test('persistent limiter has one concurrent winner and does not rely on TTL deletion', async () => {
@@ -58,14 +58,14 @@ test('persistent limiter has one concurrent winner and does not rely on TTL dele
   await assert.rejects(() => protection({}, { findOneAndUpdate: async () => { throw Error('DB unavailable'); } }).reserveWindow('ip', 'test', 300));
 });
 test('Turnstile checks success, action, and hostname; malformed emails cannot reach email headers', async () => {
-  let result = { success: true, hostname: 'www.abhivisa.com', action: 'contact' };
+  let result = { success: true, hostname: 'www.visabildio.de', action: 'contact' };
   const p = protection();
   const v = load('lib/contact-validation.ts', { '@/lib/request-protection': p }, { process: { env: { TURNSTILE_SECRET_KEY: 'test' } }, fetch: async () => ({ ok: true, json: async () => result }) });
-  assert.equal(await v.verifyContactChallenge('valid', 'www.abhivisa.com'), true);
+  assert.equal(await v.verifyContactChallenge('valid', 'www.visabildio.de'), true);
   result = { ...result, hostname: 'evil.example' };
-  assert.equal(await v.verifyContactChallenge('valid', 'www.abhivisa.com'), false);
-  result = { ...result, hostname: 'www.abhivisa.com', action: 'login' };
-  assert.equal(await v.verifyContactChallenge('valid', 'www.abhivisa.com'), false);
+  assert.equal(await v.verifyContactChallenge('valid', 'www.visabildio.de'), false);
+  result = { ...result, hostname: 'www.visabildio.de', action: 'login' };
+  assert.equal(await v.verifyContactChallenge('valid', 'www.visabildio.de'), false);
   assert.equal(v.validateContact({ email: 'a@example.com\r\nBcc: victim@example.com', topic: 'Other', message: 'Need some help' }), null);
   assert.equal(v.validateContact({ email: 'a@example.com', topic: 'Other', message: 'Need some help', reference: '<script>' }), null);
 });
@@ -87,14 +87,14 @@ function contact({ challenge = true, mailOK = true, allowed = true, dbFail = fal
     '@/models/SupportRequest': { create: async input => { const t = { ...input, save: async () => {} }; tickets.push(t); return t; } },
     '@/lib/mail': { sendEmail: async mail => { mails.push(mail); return { success: mailOK }; } },
   }, { process: { env: { TURNSTILE_SECRET_KEY: 'test', NEXT_PUBLIC_TURNSTILE_SITE_KEY: 'test' } } });
-  return { mails, tickets, post: (email = 'buyer@example.com', extra = {}, ip = 'same-network') => route.POST({ ip, url: 'https://www.abhivisa.com/api/contact', json: async () => ({ email, challengeToken: 'token', ...extra }) }) };
+  return { mails, tickets, post: (email = 'buyer@example.com', extra = {}, ip = 'same-network') => route.POST({ ip, url: 'https://visabildio.de/api/contact', json: async () => ({ email, challengeToken: 'token', ...extra }) }) };
 }
 test('contact accepts one email per IP window even with different email addresses and concurrent requests', async () => {
   const h = contact();
   const results = await Promise.all([h.post(), h.post('second@example.com'), h.post('third@example.com')]);
   assert.equal(results.filter(r => r.status === 201).length, 1);
   assert.equal(h.mails.length, 1);
-  assert.equal(h.mails[0].to, 'support@abhivisa.com');
+  assert.equal(h.mails[0].to, 'support@visabildio.de');
   assert.equal(h.mails[0].replyTo, 'buyer@example.com');
   assert.equal(h.mails[0].html, undefined);
   assert.equal(h.tickets[0].delivery, 'accepted');

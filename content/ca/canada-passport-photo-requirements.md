@@ -4,7 +4,7 @@ description: "Complete guide to Canadian passport photo requirements: 50x70mm si
 slug: "canada-passport-photo-requirements"
 h1: "Canada Passport Photo: Requirements, Size & Guidelines"
 date: "2026-08-19"
-author: "AbhiVisa Canada Team"
+author: "Visabildio Canada Team"
 category: "Canadian Passport & Citizenship"
 readingTime: "7 Min."
 keywords: "canada passport photo, canadian passport photo size, canada passport photo requirements, canada passport photo guidelines, canada passport photo regulations, canadian passport picture specifications, canada passport photo dimensions, passport photos calgary, canada citizenship photo, canada passport pic, canada permanent resident photo requirements, canada passport photo online, canada visa photo size online free, canada passport photo specification"

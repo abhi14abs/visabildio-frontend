@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://www.abhivisa.com/sitemap.xml
+Sitemap: https://visabildio.de/sitemap.xml

@@ -1,8 +1,8 @@
-# 🌐 AbhiVisa — AI-Powered Global Passport & Visa Photo Platform
+# 🌐 Visabildio — AI-Powered Global Passport & Visa Photo Platform
 
 > A production-grade AI platform that helps passport and visa applicants worldwide **create, check, validate, and download** government-compliant biometric photos — in seconds, from any device.
 
-🔗 **Official Website:** [https://www.abhivisa.com/](https://www.abhivisa.com/)
+🔗 **Official Website:** [https://visabildio.de/](https://visabildio.de/)
 
 ---
 
@@ -22,11 +22,11 @@
 
 ## Overview
 
-**AbhiVisa** solves a universal problem: **visa and passport photo rejections cost applicants time, money, and non-refundable application fees.**
+**Visabildio** solves a universal problem: **visa and passport photo rejections cost applicants time, money, and non-refundable application fees.**
 
 Government immigration portals (US State Dept, UK HMPO, Australia DFAT, Schengen Consulates, Canada IRCC) enforce strict biometric specifications (ICAO Doc 9303 & ISO/IEC 19794-5). A difference of a single millimeter in face height, slight shadow, or an off-color background leads to instant rejection.
 
-AbhiVisa combines computer vision facial landmark detection, AI background removal, and an official 50+ country specification database to auto-generate and validate compliant photos directly in the browser.
+Visabildio combines computer vision facial landmark detection, AI background removal, and an official 50+ country specification database to auto-generate and validate compliant photos directly in the browser.
 
 ---
 
@@ -45,21 +45,21 @@ AbhiVisa combines computer vision facial landmark detection, AI background remov
 
 | Tool | Route | Description |
 | :--- | :--- | :--- |
-| **Global Size Chart Hub** | [`/passport-photo-sizes`](https://www.abhivisa.com/passport-photo-sizes) | 50+ country dimensions in mm, inches, and pixels at 300 DPI. |
-| **Passport Photo Checker** | [`/passport-photo-checker`](https://www.abhivisa.com/passport-photo-checker) | 30+ point automated biometric compliance test. |
-| **Online Photo Checker** | [`/online-passport-photo-checker`](https://www.abhivisa.com/online-passport-photo-checker) | Browser-based validator with no sign-up or installation required. |
-| **DV Lottery Photo Checker** | [`/diversity-visa-lottery-photo-checker`](https://www.abhivisa.com/diversity-visa-lottery-photo-checker) | US Green Card lottery 600×600 px digital photo validator. |
-| **Australian Photo Checker** | [`/australian-passport-photo-checker`](https://www.abhivisa.com/australian-passport-photo-checker) | DFAT & APO 35×45mm, 32–36mm face height, and no-glasses check. |
-| **UK Photo Checker** | [`/uk-passport-photo-checker-online-free`](https://www.abhivisa.com/uk-passport-photo-checker-online-free) | HMPO & GOV.UK 35×45mm cream/light grey background validator. |
-| **Passport Size Photo Maker** | [`/passport-size-photo-maker`](https://www.abhivisa.com/passport-size-photo-maker) | Crop, resize, remove background, and create compliant photos. |
-| **Print Template Generator** | [`/passport-photo-print-template-generator`](https://www.abhivisa.com/passport-photo-print-template-generator) | Create 4×6 and A4 printable multi-photo sheets at 300 DPI. |
-| **Editorial Methodology** | [`/editorial-methodology`](https://www.abhivisa.com/editorial-methodology) | 5-step statutory verification process and consular sources. |
+| **Global Size Chart Hub** | [`/passport-photo-sizes`](https://visabildio.de/passport-photo-sizes) | 50+ country dimensions in mm, inches, and pixels at 300 DPI. |
+| **Passport Photo Checker** | [`/passport-photo-checker`](https://visabildio.de/passport-photo-checker) | 30+ point automated biometric compliance test. |
+| **Online Photo Checker** | [`/online-passport-photo-checker`](https://visabildio.de/online-passport-photo-checker) | Browser-based validator with no sign-up or installation required. |
+| **DV Lottery Photo Checker** | [`/diversity-visa-lottery-photo-checker`](https://visabildio.de/diversity-visa-lottery-photo-checker) | US Green Card lottery 600×600 px digital photo validator. |
+| **Australian Photo Checker** | [`/australian-passport-photo-checker`](https://visabildio.de/australian-passport-photo-checker) | DFAT & APO 35×45mm, 32–36mm face height, and no-glasses check. |
+| **UK Photo Checker** | [`/uk-passport-photo-checker-online-free`](https://visabildio.de/uk-passport-photo-checker-online-free) | HMPO & GOV.UK 35×45mm cream/light grey background validator. |
+| **Passport Size Photo Maker** | [`/passport-size-photo-maker`](https://visabildio.de/passport-size-photo-maker) | Crop, resize, remove background, and create compliant photos. |
+| **Print Template Generator** | [`/passport-photo-print-template-generator`](https://visabildio.de/passport-photo-print-template-generator) | Create 4×6 and A4 printable multi-photo sheets at 300 DPI. |
+| **Editorial Methodology** | [`/editorial-methodology`](https://visabildio.de/editorial-methodology) | 5-step statutory verification process and consular sources. |
 
 ---
 
 ## Supported Countries & Standards
 
-AbhiVisa covers over 50 countries and international document specifications:
+Visabildio covers over 50 countries and international document specifications:
 
 - 🇺🇸 **United States:** US Passport, DS-160 Non-Immigrant Visa, DV Lottery (2×2 in / 51×51 mm / 600×600 px)
 - 🇬🇧 **United Kingdom:** UK Passport, Standard Visitor Visa, Driving Licence (35×45 mm / cream or light grey bg)
@@ -112,7 +112,7 @@ AbhiVisa covers over 50 countries and international document specifications:
 ## Privacy & Data Security
 
 - **Ephemeral Processing:** Uploaded images are processed in-memory (RAM) and immediately discarded.
-- **Zero Image Retention:** AbhiVisa does not store, archive, or share user face biometric data or photographs with third parties or government agencies.
+- **Zero Image Retention:** Visabildio does not store, archive, or share user face biometric data or photographs with third parties or government agencies.
 - **End-to-End Encryption:** All data in transit is protected using standard HTTPS / TLS 1.3 encryption.
 
 ---
@@ -127,7 +127,7 @@ AbhiVisa covers over 50 countries and international document specifications:
 ### 1. Frontend Setup (Next.js)
 ```bash
 # Clone the repository
-git clone https://github.com/abhivisa/abhivisamain.git
+git clone https://github.com/Visabildio/Visabildiomain.git
 cd VisaPassport-main
 
 # Install dependencies
@@ -163,9 +163,9 @@ uvicorn main:app --reload --port 8000
 
 Have a suggestion for a new country specification or found a consular update?
 
-- Visit **[abhivisa.com/contact](https://www.abhivisa.com/contact)**
+- Visit **[visabildio.de/contact](https://visabildio.de/contact)**
 - Or submit an issue directly on GitHub.
 
 ---
 
-*Built with precision for travelers, expats, and visa applicants worldwide. © AbhiVisa.*
+*Built with precision for travelers, expats, and visa applicants worldwide. © Visabildio.*

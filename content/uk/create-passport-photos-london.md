@@ -7,7 +7,7 @@ updatedAt: "2026-10-06"
 defaultDoc: "uk-passport"
 toolTitle: "UK passport photo preparation"
 toolSubtitle: "Review the preset and your application instructions before preparing a photo."
-author: "AbhiVisa UK Team"
+author: "Visabildio UK Team"
 category: "UK Passport Photos"
 readingTime: "3 Min. Lesezeit"
 image: "https://res.cloudinary.com/dipzpwbbk/image/upload/v1784690540/uk-hero_m4cc8l.webp"
@@ -23,7 +23,7 @@ Paper applications require two identical printed photographs, 35 × 45 mm. Follo
 
 ## Finding a provider in London
 
-Before visiting a shop or booth, ask whether it supports the photo code or print format your application requires. Confirm accessibility, service availability, and price directly with the provider. AbhiVisa has not verified local listings on this page.
+Before visiting a shop or booth, ask whether it supports the photo code or print format your application requires. Confirm accessibility, service availability, and price directly with the provider. Visabildio has not verified local listings on this page.
 
 ## What our tool can do
 

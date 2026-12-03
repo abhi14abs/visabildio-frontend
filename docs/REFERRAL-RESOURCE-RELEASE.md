@@ -4,8 +4,8 @@ Release verified: 8 October 2026. Implementation commit: `797a811`.
 
 ## Published
 
-- https://www.abhivisa.com/passport-photo-checklist
-- https://www.abhivisa.com/resources/photo-checklist.html
+- https://visabildio.de/passport-photo-checklist
+- https://visabildio.de/resources/photo-checklist.html
 
 The resource gives travel and photography publishers a useful page to reference. Visitors can continue to the free checker or document selection and preview flow. The page explicitly discloses paid final downloads and does not promise official acceptance.
 

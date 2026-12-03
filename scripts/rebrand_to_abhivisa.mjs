@@ -27,7 +27,7 @@ function getAllFiles(dir, fileList = []) {
 }
 
 const files = getAllFiles(rootDir);
-console.log(`Scanning ${files.length} files for rebranding to AbhiVisa...`);
+console.log(`Scanning ${files.length} files for rebranding to Visabildio...`);
 
 let modifiedCount = 0;
 
@@ -43,39 +43,39 @@ for (const filePath of files) {
 
   // Domains & URLs
   content = content
-    .replace(/https:\/\/www\.abhivisa\.com/g, 'https://www.abhivisa.com')
-    .replace(/https:\/\/abhivisa\.com/g, 'https://www.abhivisa.com')
-    .replace(/http:\/\/www\.abhivisa\.com/g, 'https://www.abhivisa.com')
-    .replace(/http:\/\/abhivisa\.com/g, 'https://www.abhivisa.com')
-    .replace(/www\.abhivisa\.com/g, 'www.abhivisa.com')
-    .replace(/abhivisa\.com/g, 'abhivisa.com')
+    .replace(/https:\/\/www\.Visabildio\.com/g, 'https://visabildio.de')
+    .replace(/https:\/\/Visabildio\.com/g, 'https://visabildio.de')
+    .replace(/http:\/\/www\.Visabildio\.com/g, 'https://visabildio.de')
+    .replace(/http:\/\/Visabildio\.com/g, 'https://visabildio.de')
+    .replace(/www\.Visabildio\.com/g, 'www.visabildio.de')
+    .replace(/Visabildio\.com/g, 'visabildio.de')
 
     // Old domains if any lingered
-    .replace(/https:\/\/www\.abhivisa\.com/g, 'https://www.abhivisa.com')
-    .replace(/https:\/\/abhivisa\.com/g, 'https://www.abhivisa.com')
-    .replace(/www\.abhivisa\.com/g, 'www.abhivisa.com')
-    .replace(/abhivisa\.com/g, 'abhivisa.com')
+    .replace(/https:\/\/www\.Visabildio\.com/g, 'https://visabildio.de')
+    .replace(/https:\/\/Visabildio\.com/g, 'https://visabildio.de')
+    .replace(/www\.Visabildio\.com/g, 'www.visabildio.de')
+    .replace(/Visabildio\.com/g, 'visabildio.de')
 
     // Emails
-    .replace(/support@abhivisa\.com/g, 'support@abhivisa.com')
-    .replace(/admin@abhivisa\.com/g, 'admin@abhivisa.com')
-    .replace(/guest@abhivisa\.com/g, 'guest@abhivisa.com')
-    .replace(/billing@abhivisa\.com/g, 'billing@abhivisa.com')
-    .replace(/help@abhivisa\.com/g, 'help@abhivisa.com')
+    .replace(/support@Visabildio\.com/g, 'support@visabildio.de')
+    .replace(/admin@Visabildio\.com/g, 'admin@visabildio.de')
+    .replace(/guest@Visabildio\.com/g, 'guest@visabildio.de')
+    .replace(/billing@Visabildio\.com/g, 'billing@visabildio.de')
+    .replace(/help@Visabildio\.com/g, 'help@visabildio.de')
 
     // Brand Names
-    .replace(/AbhiVisa/g, 'AbhiVisa')
-    .replace(/ABHIVISA/g, 'ABHIVISA')
-    .replace(/AbhiVisa Visa/g, 'AbhiVisa')
-    .replace(/AbhiVisa/g, 'AbhiVisa')
-    .replace(/ABHIVISA/g, 'ABHIVISA')
-    .replace(/abhivisa/g, 'abhivisa')
-    .replace(/abhivisa/g, 'abhivisa');
+    .replace(/Visabildio/g, 'Visabildio')
+    .replace(/Visabildio/g, 'Visabildio')
+    .replace(/Visabildio Visa/g, 'Visabildio')
+    .replace(/Visabildio/g, 'Visabildio')
+    .replace(/Visabildio/g, 'Visabildio')
+    .replace(/Visabildio/g, 'Visabildio')
+    .replace(/Visabildio/g, 'Visabildio');
 
   // Specific phrases
   content = content
-    .replace(/visa-photos-abhivisa/g, 'visa-photos-abhivisa')
-    .replace(/abhivisa-secret-api-key-2026/g, 'abhivisa-secret-api-key-2026'); // keep backend API key match
+    .replace(/visa-photos-Visabildio/g, 'visa-photos-Visabildio')
+    .replace(/Visabildio-secret-api-key-2026/g, 'Visabildio-secret-api-key-2026'); // keep backend API key match
 
   // Restore preserved MongoDB URI if modified
   if (preservedMongo) {
@@ -92,4 +92,4 @@ for (const filePath of files) {
   }
 }
 
-console.log(`\nRebranding complete! ${modifiedCount} files updated to AbhiVisa.`);
+console.log(`\nRebranding complete! ${modifiedCount} files updated to Visabildio.`);

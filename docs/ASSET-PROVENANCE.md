@@ -8,4 +8,4 @@ Do not offer this image as a downloadable application photo. Existing technical 
 
 # Blog editorial illustrations
 
-The following local WebP assets were created with the built-in image generation tool on 2026-10-03 for AbhiVisa editorial pages: `public/blog/passport-photo-crop-guide.webp`, `public/blog/us-visa-photo-guide.webp`, and `public/blog/schengen-photo-guide.webp`. They are illustrative scenes only and do not depict official documents, customer photos, or government approval. The corresponding PNG masters remain in the same directory for traceability.
+The following local WebP assets were created with the built-in image generation tool on 2026-10-03 for Visabildio editorial pages: `public/blog/passport-photo-crop-guide.webp`, `public/blog/us-visa-photo-guide.webp`, and `public/blog/schengen-photo-guide.webp`. They are illustrative scenes only and do not depict official documents, customer photos, or government approval. The corresponding PNG masters remain in the same directory for traceability.

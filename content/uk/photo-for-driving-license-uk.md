@@ -1,10 +1,10 @@
 ---
-title: "UK Driving Licence Photo (2026) – Free DVLA Check & Maker | AbhiVisa"
+title: "UK Driving Licence Photo (2026) – Free DVLA Check & Maker | Visabildio"
 description: "Create and check UK driving licence photos online. Official DVLA 35×45 mm size, 600×750 px digital specs, background removal & print templates. Try free in seconds!"
 slug: "photo-for-driving-license-uk"
 h1: "UK Driving Licence Photo (2026): Size, Requirements & DVLA Rules"
 date: "2026-08-11"
-author: "AbhiVisa UK Team"
+author: "Visabildio UK Team"
 category: "DVLA Driving Licence"
 readingTime: "5 Min."
 keywords: "uk driving licence photo, driving license photo uk, uk driving licence photo size, uk driving licence photo requirements, dvla photo size, 35x45 mm driving licence photo"

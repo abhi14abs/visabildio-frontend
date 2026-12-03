@@ -28,7 +28,7 @@ try {
 
 const MONGODB_URI =
   process.env.MONGODB_URI ||
-  "mongodb+srv://pixpassvisa_db_user:wUYyx4YDKUrbM09D@abhivisa.wyu7lax.mongodb.net/abhivisa?retryWrites=true&w=majority";
+  "mongodb+srv://Visabildio_db_user:wUYyx4YDKUrbM09D@Visabildio.wyu7lax.mongodb.net/Visabildio?retryWrites=true&w=majority";
 
 const BlogSchema = new mongoose.Schema(
   {
@@ -36,7 +36,7 @@ const BlogSchema = new mongoose.Schema(
     slug: { type: String, required: true, unique: true },
     description: { type: String, required: true },
     content: { type: String, required: true },
-    author: { type: String, default: "AbhiVisa Editorial Team" },
+    author: { type: String, default: "Visabildio Editorial Team" },
     date: { type: String, default: () => new Date().toISOString().split("T")[0] },
     featuredImage: { type: String },
     keywords: [{ type: String }],

@@ -8,7 +8,7 @@ The coverage export contains 144 discovered-but-not-indexed URLs. Its January 19
 
 All eight canonical-conflict examples also return 200 with self-canonicals. The Google-selected destinations are not present in the supplied screenshots and require authenticated URL Inspection. Current HTTP results do not prove that Google has recrawled, accepted a canonical, or indexed a URL. Redirect and proper-alternate exclusions are often intentional.
 
-The live site already includes several earlier improvements, despite stale local delivery notes. The verified frontend repository is `abhivisa/abhivisamain`, branch `main`. Its legacy GitHub workflow targets a VPS with PM2, but public response headers confirm that the domain is hosted on Vercel. The user confirms that Vercel automatically pulls main. The release was prepared from `7dab7dd0b8c49b15b457fcfa8d4cb1200adbc3fa`; modified files matched the local pre-edit baseline.
+The live site already includes several earlier improvements, despite stale local delivery notes. The verified frontend repository is `Visabildio/Visabildiomain`, branch `main`. Its legacy GitHub workflow targets a VPS with PM2, but public response headers confirm that the domain is hosted on Vercel. The user confirms that Vercel automatically pulls main. The release was prepared from `7dab7dd0b8c49b15b457fcfa8d4cb1200adbc3fa`; modified files matched the local pre-edit baseline.
 
 ## Implemented changes
 

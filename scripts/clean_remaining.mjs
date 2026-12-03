@@ -32,20 +32,20 @@ for (const file of walk(rootDir)) {
   const preservedMongo = mongoMatch ? mongoMatch[0] : null;
 
   content = content
-    .replace(/pixpassvisa/gi, (m) => {
-      if (m === m.toUpperCase()) return 'ABHIVISA';
-      if (m[0] === m[0].toUpperCase()) return 'AbhiVisa';
-      return 'abhivisa';
+    .replace(/Visabildio/gi, (m) => {
+      if (m === m.toUpperCase()) return 'Visabildio';
+      if (m[0] === m[0].toUpperCase()) return 'Visabildio';
+      return 'Visabildio';
     })
     .replace(/pixpassport/gi, (m) => {
-      if (m === m.toUpperCase()) return 'ABHIVISA';
-      if (m[0] === m[0].toUpperCase()) return 'AbhiVisa';
-      return 'abhivisa';
+      if (m === m.toUpperCase()) return 'Visabildio';
+      if (m[0] === m[0].toUpperCase()) return 'Visabildio';
+      return 'Visabildio';
     })
     .replace(/pixpass/gi, (m) => {
-      if (m === m.toUpperCase()) return 'ABHIVISA';
-      if (m[0] === m[0].toUpperCase()) return 'AbhiVisa';
-      return 'abhivisa';
+      if (m === m.toUpperCase()) return 'Visabildio';
+      if (m[0] === m[0].toUpperCase()) return 'Visabildio';
+      return 'Visabildio';
     });
 
   // Restore preserved mongo if exists

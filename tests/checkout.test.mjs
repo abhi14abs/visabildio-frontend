@@ -80,7 +80,7 @@ test('email provider rejection is recorded as failed without losing payment succ
 test('reply-to is optional and missing required mail configuration returns a failure', async () => {
   const payloads = [];
   const mocks = { resend: { Resend: class { emails = { send: async (payload) => { payloads.push(payload); return { data: { id: 'mail' } }; } }; } } };
-  const mail = load('lib/mail.ts', mocks, { process: { env: { RESEND_API_KEY: 'test', RESEND_FROM_EMAIL: 'AbhiVisa <hello@example.com>' } } });
+  const mail = load('lib/mail.ts', mocks, { process: { env: { RESEND_API_KEY: 'test', RESEND_FROM_EMAIL: 'Visabildio <hello@example.com>' } } });
   assert.equal((await mail.sendEmail({ to: 'user@example.com', subject: 'Photo', text: 'Ready' })).success, true);
   assert.equal('replyTo' in payloads[0], false);
   const missing = load('lib/mail.ts', mocks, { process: { env: {} } });
@@ -88,7 +88,7 @@ test('reply-to is optional and missing required mail configuration returns a fai
 });
 
 function checkout({ failVerification = false, saved = null } = {}) {
-  const effects = [], calls = [], storage = new Map(saved ? [['abhivisa:payment:current', JSON.stringify(saved)]] : []);
+  const effects = [], calls = [], storage = new Map(saved ? [['Visabildio:payment:current', JSON.stringify(saved)]] : []);
   let options, paid = false, success;
   const states = [];
   const hook = load('app/preview/[id]/hooks/usePayment.ts', { react: {
@@ -114,7 +114,7 @@ test('double click opens one order, uses server key, and signed-in success stays
   await Promise.all([h.result.handlePayment(), h.result.handlePayment()]);
   assert.equal(h.calls.length, 1);
   assert.equal(h.options.key, 'server-key');
-  assert.equal(h.options.name, 'AbhiVisa');
+  assert.equal(h.options.name, 'Visabildio');
   h.options.handler(receipt);
   h.options.modal.ondismiss();
   await settle();

@@ -4,7 +4,7 @@ description: "Check UK Application Registration Card (ARC) photo requirements, s
 slug: "uk-application-registration-card-passport-size-photo"
 h1: "Create UK Application Registration Card (ARC) Photo"
 date: "2026-08-18"
-author: "AbhiVisa UK Team"
+author: "Visabildio UK Team"
 category: "UK Immigration & Asylum Documents"
 readingTime: "5 Min."
 keywords: "uk application registration card, application registration card uk, asylum arc card uk, uk border agency application registration card, uk arc photo"

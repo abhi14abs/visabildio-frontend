@@ -2,9 +2,9 @@
  * Pings IndexNow (Bing/Yandex) with a list of URLs.
  * @param {string[]} urls - List of absolute URLs to index.
  * @param {string} key - IndexNow API key.
- * @param {string} host - Site hostname (e.g., 'www.abhivisa.com').
+ * @param {string} host - Site hostname (e.g., 'www.visabildio.de').
  */
-async function pingIndexNow(urls, key = "5f8e91023c4a4e1ebda2f2709eab758d", host = "www.abhivisa.com") {
+async function pingIndexNow(urls, key = "5f8e91023c4a4e1ebda2f2709eab758d", host = "www.visabildio.de") {
     const endpoint = "https://api.indexnow.org/IndexNow";
     const payload = {
         host: host,

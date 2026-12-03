@@ -32,10 +32,10 @@ HTTP 200, crawlable links and self-canonicals do not prove Googlebot fetched a U
 
 ## Deployment and Google follow-up
 
-Not deployed. The workspace has no Git remote. The previously documented A:\pps\abhivisamain checkout points to github.com/abhivisa/abhivisamain but is at ca6a73f, lacks the current SiteFooter and app/sitemap.ts, and differs from the live application. Do not replace this checkout wholesale or deploy this old base. Confirm the repository/branch that currently deploys the live site, then apply these changes to its current source and repeat the build and live audits.
+Not deployed. The workspace has no Git remote. The previously documented A:\pps\Visabildiomain checkout points to github.com/Visabildio/Visabildiomain but is at ca6a73f, lacks the current SiteFooter and app/sitemap.ts, and differs from the live application. Do not replace this checkout wholesale or deploy this old base. Confirm the repository/branch that currently deploys the live site, then apply these changes to its current source and repeat the build and live audits.
 
 After deployment:
-1. Verify /sitemap.xml and the changed directory/footer links; run the live discovery audit using SEO_TEST_ORIGIN=https://www.abhivisa.com.
+1. Verify /sitemap.xml and the changed directory/footer links; run the live discovery audit using SEO_TEST_ORIGIN=https://visabildio.de.
 2. Check Search Console Sitemaps for a successful fetch and its last-read date. Submit the existing sitemap URL if it is not registered or its submission has an error; do not keep resubmitting it as a speed tactic.
 3. Inspect the homepage, /passport-photos, /visa-photo, /de, a formerly unreachable country guide, and /uk-passport-size-photo-maker. Check indexed inspection and live availability separately. Request indexing once for a small set of materially improved priority URLs.
 4. Inspect each of the four canonical conflicts and compare Google-selected and declared canonicals before deciding on consolidation.
@@ -51,4 +51,4 @@ Sources:
 
 ## GitHub handoff — 7 October 2026
 
-The current remote main branch was verified at 959005c and contains the current application. The older A: checkout was behind. These changes are being delivered from a fresh checkout of https://github.com/abhivisa/abhivisamain on main. Application, library, content, data, test and build-configuration files match the previously verified source after line-ending normalization. Production deployment and Google recrawling must be checked separately after the push.
+The current remote main branch was verified at 959005c and contains the current application. The older A: checkout was behind. These changes are being delivered from a fresh checkout of https://github.com/Visabildio/Visabildiomain on main. Application, library, content, data, test and build-configuration files match the previously verified source after line-ending normalization. Production deployment and Google recrawling must be checked separately after the push.

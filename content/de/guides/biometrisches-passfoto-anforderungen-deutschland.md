@@ -4,7 +4,7 @@ description: "Alles zum digitalen Lichtbild für Personalausweis & Reisepass: Wa
 slug: "biometrisches-passfoto-anforderungen-deutschland"
 date: "2026-08-07"
 updatedAt: "2026-11-28"
-author: "AbhiVisa Redaktion"
+author: "Visabildio Redaktion"
 category: "Passfoto & Dokumente"
 readingTime: "4 Min. Lesezeit"
 image: "https://res.cloudinary.com/dipzpwbbk/image/upload/v1779008016/c24d89b1-ab0e-4f1d-9035-5814bc7b91ca_preview_ip9ogs.jpg"
@@ -40,7 +40,7 @@ Die Pflicht zur behördlichen Terminalerfassung gilt ausschließlich für inlän
 | :--- | :--- | :--- | :--- |
 | **Bürgeramt-Terminal** | ca. 6,00 € | Nur während Behördentermin | Nur Personalausweis / Reisepass |
 | **Fotostudio / Fotograf** | 15,00 € – 25,00 € | Termin & Anfahrt nötig | Alle Dokumente |
-| **AbhiVisa Passfoto-Online** | ab 5,99 € | Sofort am Smartphone, 24/7 | Gesundheitskarte, Führerschein, Visa, Konsulate |
+| **Visabildio Passfoto-Online** | ab 5,99 € | Sofort am Smartphone, 24/7 | Gesundheitskarte, Führerschein, Visa, Konsulate |
 
 ## 4. Passfoto vorab prüfen: Darauf sollten Sie achten
 

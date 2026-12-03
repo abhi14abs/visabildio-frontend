@@ -4,7 +4,7 @@ description: "Vollständige Checkliste für biometrische Passbilder in Deutschla
 slug: "biometrisches-passbild-alle-anforderungen"
 date: "2026-08-16"
 updatedAt: "2026-11-28"
-author: "AbhiVisa Redaktion"
+author: "Visabildio Redaktion"
 category: "Passfoto & Dokumente"
 readingTime: "5 Min. Lesezeit"
 image: "https://res.cloudinary.com/dipzpwbbk/image/upload/v1779008016/c24d89b1-ab0e-4f1d-9035-5814bc7b91ca_preview_ip9ogs.jpg"
@@ -64,7 +64,7 @@ Die richtige Kleidung ist entscheidend für den geforderten Bildkontrast:
 
 ## 8. Passbild online prüfen & selber machen
 
-Mit [AbhiVisa](/de/passbild-online) können Sie Ihr Foto bequem mit dem Smartphone aufnehmen:
+Mit [Visabildio](/de/passbild-online) können Sie Ihr Foto bequem mit dem Smartphone aufnehmen:
 1. Nehmen Sie ein Foto bei Tageslicht vor einer hellen Wand auf.
 2. Laden Sie es in unserem Passfoto-Generator hoch.
 3. Die KI schneidet das Bild automatisch auf 35 × 45 mm zu, misst die Gesichtshöhe (32–36 mm), korrigiert den Hintergrund und prüft alle biometrischen Kriterien.

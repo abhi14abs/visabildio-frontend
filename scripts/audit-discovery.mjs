@@ -4,7 +4,7 @@ import path from 'node:path';
 // Use the generated sitemap and HTML so new routes are covered automatically.
 // Set SEO_TEST_ORIGIN to audit the public deployment with read-only requests.
 const origin = process.env.SEO_TEST_ORIGIN;
-const site = 'https://www.abhivisa.com';
+const site = 'https://visabildio.de';
 const read = async pathname => {
   if (origin) {
     const response = await fetch(new URL(pathname, origin), {
