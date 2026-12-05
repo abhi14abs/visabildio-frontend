@@ -9,7 +9,7 @@ export default async function PreviewPage(props: {
   const query = await props.searchParams;
   const currencyOverride = query.currency === "USD" ? "USD" : undefined;
   const [localPrice, expertPrice] = await Promise.all([
-    getLocalPrice(4.99, currencyOverride), getLocalPrice(6.99, currencyOverride, true),
+    getLocalPrice(6.99, currencyOverride), getLocalPrice(8.99, currencyOverride, true),
   ]);
   // A refresh renders a stable shell. Load the saved photo through the same
   // public endpoint that succeeds after processing, without a second auth/DB

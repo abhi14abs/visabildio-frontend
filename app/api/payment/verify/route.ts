@@ -142,7 +142,7 @@ export async function POST(req: Request) {
         guestEmail: userEmail || "customer@visabildio.de",
         documentType: photo.documentType,
         isExpert: Boolean(photo.isExpert),
-        amount: photo.isExpert ? 6.99 : 4.99,
+        amount: photo.isExpert ? 8.99 : 6.99,
         currency: "USD",
         status: "paid",
         photoId: photo._id,

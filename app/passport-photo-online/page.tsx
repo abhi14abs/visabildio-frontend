@@ -354,7 +354,7 @@ function ToolForm() {
             <ShieldCheck size={18} className="text-emerald-600" />
             <span>
               <strong>Free preview first.</strong> High-res download + 4×6&Prime; print sheet just{" "}
-              <PriceDisplay basePrice={4.99} /> once. No recurring subscription.
+              <PriceDisplay basePrice={6.99} /> once. No recurring subscription.
             </span>
           </p>
 
@@ -374,7 +374,7 @@ function ToolForm() {
             You only pay after you review your processed biometric photo and compliance checks.
             Previewing is 100% free. Once you are completely satisfied with the result, download your
             individual 300 DPI digital photo and printable 4×6″ sheet for a one-time payment of{" "}
-            <PriceDisplay basePrice={4.99} />.
+            <PriceDisplay basePrice={6.99} />.
           </p>
         </details>
         <details>

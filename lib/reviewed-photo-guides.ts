@@ -18,7 +18,7 @@ export const reviewedPhotoGuides: Record<string, ReviewedPhotoGuide> = {
     description: 'Official US visa photo tool & US embassy photo cropper (2026). Crop and validate to exact 600×600 px (2×2 in), under 240 KB for DS-160, green card, and visa interview.',
     heading: 'US Visa Photo Tool: US Embassy, DS-160 & Green Card Biometric Guidelines',
     intro: 'Need a photo for your US visa application or US embassy appointment? Crop, resize, and validate any portrait into an official 2×2 inch (600×600 px, under 240 KB) JPEG meeting US Department of State, DS-160, and US embassy biometric standards.',
-    image: '/images/example-portrait.webp', imageAlt: 'AI-generated illustrative portrait, not a submitted or accepted visa photo',
+    image: '/images/us-visa-photo.png', imageAlt: 'AI-generated illustrative portrait, not a submitted or accepted visa photo',
     facts: [{label:'Digital dimensions',value:'600–1200 px square'},{label:'File format',value:'JPEG, sRGB colour'},{label:'Maximum file size',value:'240 kB'}],
     sections: [
       {heading:'DS-160 digital photo requirements', paragraphs:['The State Department specifies a square JPEG, from 600 × 600 to 1200 × 1200 pixels, in 24-bit sRGB colour. The file must be no larger than 240 kB, with compression no greater than 20:1. Check the saved file, not only the preview shown in an editor.'],source:0},

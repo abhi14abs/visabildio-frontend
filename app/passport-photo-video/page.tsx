@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 };
 
 export default function PhotoVideoPage() {
-  const youtubeId = process.env.NEXT_PUBLIC_PHOTO_VIDEO_YOUTUBE_ID?.trim() || "erH4ogHwQmA";
+  const youtubeId = process.env.NEXT_PUBLIC_PHOTO_VIDEO_YOUTUBE_ID?.trim();
   const validId = youtubeId && /^[A-Za-z0-9_-]{11}$/.test(youtubeId) ? youtubeId : null;
   const schema = {
     "@context": "https://schema.org", "@type": "VideoObject",

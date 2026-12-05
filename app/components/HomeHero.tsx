@@ -34,7 +34,7 @@ export default function HomeHero() {
         <div className="studio-perks">
           <span><Check size={16} /> Kostenlose Vorschau &amp; Prüfung</span>
           <span><Check size={16} /> 100 % DSGVO-konform &amp; sofortige Löschung</span>
-          <span><Check size={16} /> Fester Einmalpreis (4,99 &euro;)</span>
+          <span><Check size={16} /> Fester Einmalpreis (6,99 &euro;)</span>
           <span><Check size={16} /> Keine App-Installation nötig</span>
         </div>
 
