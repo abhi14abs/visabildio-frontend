@@ -9,14 +9,12 @@ import Logo from "./Logo";
 
 const links = [
   ["/passport-photo-online", "Passbild-Editor"],
-  ["/passport-photo-checker", "Kostenloser Check"],
+  ["/passport-photo-checker", "Biometrie-Check"],
   ["/passport-photo-sizes", "Fotoformate"],
   ["/passport-photos", "Passbild-Guides"],
   ["/visa-photo", "Visum-Guides"],
-  ["/#how-it-works", "So funktioniert's"],
   ["/#pricing", "Preise"],
   ["/faq", "FAQ"],
-  ["/contact", "Support"],
 ];
 
 export default function SiteHeader() {

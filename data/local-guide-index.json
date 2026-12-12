@@ -37,5 +37,40 @@
     "title": "Digitales Passfoto für Personalausweis & Bürgeramt: Regeln 2026",
     "date": "2026-08-07",
     "updatedAt": "2026-11-28"
+  },
+  {
+    "prefix": "de/guides",
+    "slug": "china-visum-foto-anforderungen-33x48",
+    "title": "China Visum Foto Anforderungen 2026: Maße 33×48 mm, Pixel, Schmuck & Ohren",
+    "date": "2026-12-12",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "prefix": "de/guides",
+    "slug": "icao-doc-9303-biometrisches-passbild-standard",
+    "title": "ICAO Doc 9303 Standard für biometrische Passbilder & Visafotos einfach erklärt (2026)",
+    "date": "2026-12-12",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "prefix": "de/guides",
+    "slug": "indien-visum-foto-anforderungen-51x51",
+    "title": "Indien Visum & OCI Foto Anforderungen 2026: 51×51 mm (e-Visa vs. OCI Hintergrund)",
+    "date": "2026-12-12",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "prefix": "de/guides",
+    "slug": "kanada-visum-reisepass-foto-anforderungen-50x70",
+    "title": "Kanada Reisepass & Visum Foto Anforderungen 2026: Sondermaß 50×70 mm (IRCC)",
+    "date": "2026-12-12",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "prefix": "de/guides",
+    "slug": "us-visum-foto-ds160-anforderungen-51x51",
+    "title": "US Visum Foto (DS-160) & ESTA Anforderungen 2026: Maße 51×51 mm, Pixel & Regeln",
+    "date": "2026-12-12",
+    "updatedAt": "2026-12-12"
   }
 ]

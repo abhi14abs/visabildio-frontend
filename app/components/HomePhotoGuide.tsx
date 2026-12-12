@@ -34,7 +34,7 @@ export function HomeCaptureGuide() {
     { icon: Camera, title: "Keep the photo genuine", body: "Use a recent, sharp photograph. Avoid beauty filters and facial retouching, and follow your authority’s expression and background rules." },
   ];
   return <section className="studio-wrap studio-section home-capture-guide" id="photo-at-home" aria-labelledby="photo-at-home-title">
-    <div className="home-capture-intro"><p className="studio-eyebrow">A BETTER PHOTO STARTS HERE</p><h2 id="photo-at-home-title">How to take a passport<br />photo at home.</h2><p>Your phone can be a useful starting point. Good lighting and a straight-on portrait give you a clearer image to review before uploading.</p><Link href="/passport-photo-video" className="studio-text-link">Watch the photo preparation guide <ArrowUpRight size={17} /></Link></div>
+    <div className="home-capture-intro"><p className="studio-eyebrow">A BETTER PHOTO STARTS HERE</p><h2 id="photo-at-home-title">How to take a passport<br />photo at home.</h2><p>Your phone can be a useful starting point. Good lighting and a straight-on portrait give you a clearer image to review before uploading.</p><Link href="/passport-photo-checklist" className="studio-text-link">Review the photo preparation checklist <ArrowUpRight size={17} /></Link></div>
     <div className="home-capture-tips">{tips.map(({ icon: Icon, title, body }, i) => <article key={title}><span className="home-tip-number">0{i + 1}</span><Icon size={22} /><div><h3>{title}</h3><p>{body}</p></div></article>)}</div>
   </section>;
 }

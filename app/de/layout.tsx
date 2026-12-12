@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     description: "Passbild-Ratgeber und Werkzeuge von Visabildio. Bildqualität und den vorgeschriebenen Abgabeweg getrennt prüfen.",
     url: "https://visabildio.de/de",
     siteName: "Visabildio",
-    images: [{ url: "https://visabildio.de/images/guides/de-guides.png", width: 1200, height: 630, alt: "Visabildio - Passfoto Online" }],
+    images: [{ url: "https://visabildio.de/images/guides/de-guides-visabildio.png", width: 1200, height: 630, alt: "Visabildio - Passfoto Online" }],
     locale: "de_DE",
     type: "website",
   },
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Visabildio | Biometrische Passbilder & Visumfotos Online",
     description: "Pass- und Visumfotos vorbereiten und Bildanforderungen verstehen. Prüfen Sie die Vorgaben Ihrer zuständigen Behörde.",
-    images: ["https://visabildio.de/images/guides/de-guides.png"],
+    images: ["https://visabildio.de/images/guides/de-guides-visabildio.png"],
   },
 };
 

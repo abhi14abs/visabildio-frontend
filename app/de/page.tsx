@@ -9,13 +9,22 @@ import { Target, Zap, Lock, CreditCard, Globe, Printer, ShieldCheck, FileCheck, 
 export const metadata: Metadata = {
   title: "Passfoto & Visumfoto Online Erstellen 2026 | Offiziell & Geprüft | Visabildio",
   description:
-    "Erstellen Sie offizielle Passfotos, Visumbilder und Bewerbungsfotos online für über 50 Länder. Automatische KI-Freistellung, BMI- & ICAO-Prüfung in 30 Sekunden ab 6.99 €.",
-
+    "Erstellen Sie offizielle Passfotos, Visumbilder und Gesundheitskarten-Fotos online für Deutschland & 50+ Länder. Automatische KI-Freistellung, BMI- & ICAO-Prüfung in 30 Sekunden ab 6,99 €.",
+  keywords: [
+    "passfoto online",
+    "biometrisches passbild",
+    "visum foto online",
+    "icao doc 9303 passbild",
+    "gesundheitskarte foto",
+    "passbild 35x45 mm",
+    "us visum foto 51x51",
+    "china visum foto 33x48",
+  ],
   alternates: {
     canonical: "https://visabildio.de/de",
     languages: {
       de: "https://visabildio.de/de",
-      en: "https://visabildio.de/",
+      en: "https://visabildio.de/en",
       fr: "https://visabildio.de/fr",
       "x-default": "https://visabildio.de/",
     },
@@ -78,7 +87,7 @@ const benefits = [
   },
   {
     icon: CreditCard,
-    title: "Passfoto kostenlos testen, ab 5,99 € kaufen",
+    title: "Passfoto kostenlos testen, ab 6,99 € kaufen",
     desc: "Sie prüfen Ihr Ergebnis kostenlos, bevor Sie bezahlen. Kein Abonnement, keine versteckten Kosten — günstiger als die Behördengebühr von 6 € am PointID®-Terminal.",
   },
   {
@@ -685,6 +694,81 @@ export default function DeHomePage() {
 
         {/* ══════════════ BEWERTUNGEN ══════════════ */}
         {/* Customer reviews withheld until their provenance can be verified. */}
+
+        {/* ══════════════ SPEZIAL-GUIDES (ICAO & VISUM) ══════════════ */}
+        <section aria-labelledby="de-guides-title" className="bg-slate-50 py-14 border-t border-slate-200/80">
+          <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-10">
+            <header className="mb-8 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-widest text-blue-700">
+                  Offizielle Länder- &amp; Norm-Guides
+                </p>
+                <h2 id="de-guides-title" className="mt-1 text-2xl font-bold text-slate-900">
+                  ICAO Doc 9303 &amp; strenge Visum-Formate im Überblick
+                </h2>
+              </div>
+              <Link href="/de/guides" className="text-sm font-semibold text-blue-700 hover:underline whitespace-nowrap">
+                Alle Ratgeber ansehen →
+              </Link>
+            </header>
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {[
+                {
+                  href: "/de/guides/icao-doc-9303-biometrisches-passbild-standard",
+                  badge: "Weltstandard",
+                  title: "ICAO Doc 9303 Standard",
+                  desc: "Kopfverhältnis (70–80 %), Augenabstand, DPI & Lichtregeln für ePass und Visum.",
+                },
+                {
+                  href: "/de/guides/us-visum-foto-ds160-anforderungen-51x51",
+                  badge: "51 × 51 mm (2×2\")",
+                  title: "USA Visum (DS-160 & ESTA)",
+                  desc: "600–1200 px, max. 240 KB, exakte Augenhöhe und striktes Brillenverbot.",
+                },
+                {
+                  href: "/de/guides/china-visum-foto-anforderungen-33x48",
+                  badge: "33 × 48 mm",
+                  title: "China Visum (COVA / CVASC)",
+                  desc: "40–120 KB JPEG, Kopfbreite 15–22 mm, beide Ohren frei & kein Schmuck.",
+                },
+                {
+                  href: "/de/guides/indien-visum-foto-anforderungen-51x51",
+                  badge: "51 × 51 mm (1:1)",
+                  title: "Indien e-Visum & OCI-Karte",
+                  desc: "Wichtiger Hintergrund-Unterschied: Reinweiß (e-Visum) vs. Hellgrau/Creme (OCI).",
+                },
+                {
+                  href: "/de/guides/kanada-visum-reisepass-foto-anforderungen-50x70",
+                  badge: "50 × 70 mm",
+                  title: "Kanada Reisepass & IRCC",
+                  desc: "Sonderformat 50×70 mm, 31–36 mm Gesichtshöhe & strenges Schattenverbot.",
+                },
+                {
+                  href: "/de/visum-foto",
+                  badge: "50+ Länder",
+                  title: "Alle Visumfotos online erstellen",
+                  desc: "Passendes Länderformat wählen, kostenlos prüfen & direkt herunterladen.",
+                },
+              ].map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="group rounded-2xl border border-slate-200 bg-white p-5 transition-all hover:border-blue-300 hover:shadow-md"
+                >
+                  <span className="inline-block rounded-full bg-blue-50 px-2.5 py-0.5 text-[11px] font-bold text-blue-700">
+                    {item.badge}
+                  </span>
+                  <h3 className="mt-2.5 text-base font-bold text-slate-900 group-hover:text-blue-700">
+                    {item.title}
+                  </h3>
+                  <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
+                    {item.desc}
+                  </p>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
 
         {/* ══════════════ FAQ ══════════════ */}
         <section aria-labelledby="faq-h2" className="py-14 sm:py-20">
