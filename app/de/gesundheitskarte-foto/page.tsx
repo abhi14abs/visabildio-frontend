@@ -4,9 +4,9 @@ import Link from "next/link";
 
 /* ─── Metadata ─── */
 export const metadata: Metadata = {
-  title: "Foto für Krankenkassenkarte & Gesundheitskarte (eGK) Selber Machen | TK, AOK, Barmer | Visabildio",
+  title: "Krankenkassenkarte Foto selber machen | TK, Barmer, DAK, hkk, AOK",
   description:
-    "Foto für Krankenkassenkarte & Gesundheitskarte (eGK) mit dem Handy selber machen: 35×45 mm passgenau für TK, AOK, Barmer, DAK, hkk & KKH. Jetzt kostenlos prüfen & in 30 Sek. online hochladen!",
+    "Foto für Krankenkassenkarte (eGK) mit dem Handy selber machen: 35×45 mm passgenau für hkk.de/foto-übermitteln, dak.de/bildupload, tk.de/passbild, Barmer & AOK. Kostenlos prüfen!",
   keywords: [
     "foto für krankenkassenkarte",
     "bild für gesundheitskarte selber machen",
@@ -634,12 +634,28 @@ export default function GesundheitskarteFotoPage() {
           <div className="text-center mb-12">
             <p className="text-blue-600 font-bold text-xs uppercase tracking-widest mb-2">Häufige Fragen</p>
             <h2 className="text-3xl sm:text-4xl font-black tracking-tight text-slate-900">
-              FAQ – Gesundheitskarte Foto
+              FAQ – Gesundheitskarte &amp; Krankenkassen-Upload
             </h2>
             <p className="mt-3 text-slate-500 max-w-xl mx-auto">
-              Antworten auf die häufigsten Fragen zum Foto für die eGK – basierend auf
-              offiziellen Angaben von AOK, Barmer, VIACTIV und § 291 SGB V.
+              Antworten auf die häufigsten Fragen zum Foto für die eGK – inklusive direkter Upload-Hinweise für TK (tk.de/passbild), hkk (hkk.de/foto-übermitteln), DAK (dak.de/bildupload), Barmer, AOK &amp; KKH.
             </p>
+          </div>
+
+          <div className="mb-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {[
+              { name: "TK (Techniker Krankenkasse)", portal: "tk.de/passbild / TK-App", spec: "JPEG, 35×45 mm, max. 10 MB, heller Hintergrund" },
+              { name: "hkk Krankenkasse", portal: "hkk.de/foto-übermitteln", spec: "JPEG/PNG, 35×45 mm, aktuelles Frontalporträt" },
+              { name: "DAK-Gesundheit", portal: "dak.de/bildupload / DAK-App", spec: "JPEG, Hochformat 35×45 mm, guter Kontrast" },
+              { name: "BARMER", portal: "barmer.de/lichtbild / BARMER-App", spec: "JPEG, 35×45 mm, neutraler Hintergrund" },
+              { name: "AOK (alle Landesverbände)", portal: "Meine AOK / aokbild.de", spec: "JPEG, 35×45 mm, Kopf 70–80 % der Bildhöhe" },
+              { name: "KKH Kaufmännische", portal: "kkh.de / Lichtbild-Upload", spec: "JPEG, 35×45 mm, ohne Rand & Schatten" },
+            ].map((k) => (
+              <div key={k.name} className="bg-white border border-slate-200 rounded-xl p-4 shadow-xs">
+                <h3 className="font-bold text-slate-900 text-sm">{k.name}</h3>
+                <p className="text-xs font-semibold text-blue-700 mt-1">{k.portal}</p>
+                <p className="text-xs text-slate-600 mt-1">{k.spec}</p>
+              </div>
+            ))}
           </div>
 
           <div className="flex flex-col gap-3">

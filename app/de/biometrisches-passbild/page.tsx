@@ -5,9 +5,9 @@ import { Lock, Zap, ShieldCheck, CheckCircle2, Check, ArrowRight, X, Star } from
 
 /* ─── Metadata ─── */
 export const metadata: Metadata = {
-  title: "Biometrisches Passbild prüfen, erstellen & Maße (35×45 mm) | Online Check | Visabildio",
+  title: "Biometrisches Passbild (35×45 mm) prüfen & erstellen | Visabildio",
   description:
-    "Biometrisches Passbild online prüfen & erstellen: 35×45 mm Schablone für Reisepass, Personalausweis & ePass. Sofort-Check für Brille, Schärfe, Format & Hintergrund. Jetzt kostenlos testen!",
+    "Biometrisches Passbild online prüfen & zuschneiden (35×45 mm): Kostenloser KI-Check für Reisepass, Personalausweis, Führerschein & Visum nach BMI & ICAO 9303.",
   keywords: [
     "biometrisches Passbild",
     "passbild prüfen",

@@ -3,10 +3,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Check, X as Cross, Clock, ShieldCheck as Shield, Euro, Car } from "lucide-react";
 export const metadata: Metadata = {
-  openGraph: { title: "Führerschein-Foto: Vorbereitung und Hinweise | Visabildio", description: "Hinweise zur Vorbereitung eines Führerschein-Fotos. Prüfen Sie die Vorgaben Ihrer Führerscheinstelle vor der Einreichung.", url: "https://visabildio.de/de/fuehrerschein-foto", siteName: "Visabildio", type: "website", images: ["https://visabildio.de/opengraph-image"] },
-  twitter: { card: "summary_large_image", title: "Führerschein-Foto: Vorbereitung und Hinweise | Visabildio", description: "Hinweise zur Vorbereitung eines Führerschein-Fotos. Prüfen Sie die Vorgaben Ihrer Führerscheinstelle vor der Einreichung.", images: ["https://visabildio.de/opengraph-image"] },
-  title: "Führerschein-Foto: Vorbereitung und Hinweise | Visabildio",
-  description: "Hinweise zur Vorbereitung eines Führerschein-Fotos. Prüfen Sie die Vorgaben Ihrer Führerscheinstelle vor der Einreichung.",
+  openGraph: { title: "Führerschein-Foto (35×45 mm) online erstellen & prüfen | Visabildio", description: "Biometrisches Führerschein-Bild (35×45 mm) mit dem Handy selber machen: Kostenlose KI-Prüfung, 600 DPI JPEG & 4×6-Druckvorlage für Umtausch & Neuantrag.", url: "https://visabildio.de/de/fuehrerschein-foto", siteName: "Visabildio", locale: "de_DE", type: "website", images: ["https://visabildio.de/opengraph-image"] },
+  twitter: { card: "summary_large_image", title: "Führerschein-Foto (35×45 mm) online erstellen & prüfen | Visabildio", description: "Biometrisches Führerschein-Bild (35×45 mm) mit dem Handy selber machen: Kostenlose KI-Prüfung, 600 DPI JPEG & 4×6-Druckvorlage.", images: ["https://visabildio.de/opengraph-image"] },
+  title: "Führerschein-Foto (35×45 mm) online erstellen & prüfen | Visabildio",
+  description: "Biometrisches Führerschein-Bild (35×45 mm) mit dem Handy selber machen: Kostenlose KI-Prüfung, 600 DPI JPEG & 4×6-Druckvorlage für Umtausch & Neuantrag.",
+  keywords: ["führerschein bild", "führerschein foto", "foto für führerschein", "führerschein foto anforderungen", "führerscheinfoto", "passbild für führerschein", "führerschein bild biometrisch", "führerschein foto größe"],
   alternates: { canonical: "https://visabildio.de/de/fuehrerschein-foto" },
 };
 
@@ -79,7 +80,7 @@ const vergleich = [
 ];
 
 const kosten = [
-  { label: "Foto bei Visabildio", value: "ab 7,99 €", icon: "euro" },
+  { label: "Foto bei Visabildio", value: "4,99 €", icon: "euro" },
   { label: "Foto beim Fotografen", value: "8–15 €", icon: "euro" },
   { label: "Umtauschgebühr (GebOSt)", value: "25,30 €", icon: "shield" },
   { label: "Direktversand (optional)", value: "5,10 €", icon: "clock" },
