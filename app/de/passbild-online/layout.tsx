@@ -1,15 +1,15 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Passbild Online Erstellen 2026 | Biometrisches Passfoto 35x45 mm",
-  description: "Passbild online vorbereiten: Dokument auswählen und Foto prüfen. Beachten Sie die Aufnahme- und Abgabevorgaben Ihrer zuständigen Behörde.",
+  title: "Passbild & Visumfoto online erstellen (35×45 mm) | Visabildio",
+  description: "Biometrisches Passbild & Visumfoto (35×45 mm & 51×51 mm) online erstellen: Kostenloser KI-Check, Hintergrund entfernen & 300-DPI-Download in 30 Sek.",
   alternates: {
     canonical: "https://visabildio.de/de/passbild-online",
     languages: {
       en: "https://visabildio.de/passport-photo-online",
       fr: "https://visabildio.de/fr/photo-identite-en-ligne",
       de: "https://visabildio.de/de/passbild-online",
-      "x-default": "https://visabildio.de/passport-photo-online",
+      "x-default": "https://visabildio.de/de/passbild-online",
     },
   },
   openGraph: {

@@ -34,7 +34,7 @@ export const metadata: Metadata = {
       en: "https://visabildio.de/passport-photos",
       fr: "https://visabildio.de/fr/photo-passeport",
       de: "https://visabildio.de/de/biometrisches-passbild",
-      "x-default": "https://visabildio.de/passport-photos",
+      "x-default": "https://visabildio.de/de/biometrisches-passbild",
     },
   },
   openGraph: {

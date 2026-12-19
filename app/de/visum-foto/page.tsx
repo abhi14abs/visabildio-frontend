@@ -4,9 +4,9 @@ import Link from "next/link";
 
 /* ─── Metadata ─── */
 export const metadata: Metadata = {
-  title: "Visum Foto online erstellen & prüfen: USA, Indien, China & Schengen | Visabildio",
+  title: "Visum Foto online erstellen (USA, Indien, China, Schengen)",
   description:
-    "Visumfoto in 30 Sekunden online erstellen & prüfen: 51×51 mm (2×2 Zoll) für USA & Indien, 35×45 mm für Schengen, 33×48 mm für China. 100% botschaftskonform nach ICAO-Norm.",
+    "Visumfoto in 30 Sek. online erstellen & prüfen: 51×51 mm (USA & Indien), 35×45 mm (Schengen & UK), 33×48 mm (China). Botschaftskonform nach ICAO-Norm.",
   keywords: [
     "visum foto",
     "visumfoto online erstellen",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
       en: "https://visabildio.de/visa-photo",
       fr: "https://visabildio.de/fr/photo-visa",
       de: "https://visabildio.de/de/visum-foto",
-      "x-default": "https://visabildio.de/visa-photo",
+      "x-default": "https://visabildio.de/de/visum-foto",
     },
   },
   openGraph: {
