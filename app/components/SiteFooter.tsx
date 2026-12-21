@@ -132,6 +132,17 @@ export default async function SiteFooter() {
                   height="60"
                 />
               </a>
+              <a
+                href="https://theonestartup.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="https://theonestartup.com/badages-awards.svg"
+                  alt="Featured on The One Startup"
+                  style={{ height: "54px", width: "auto" }}
+                />
+              </a>
             </div>
           </div>
         </div>
