@@ -100,6 +100,18 @@ export default async function SiteFooter() {
                 height="32"
               />
             </a>
+            <a
+              href="https://twelve.tools"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="https://twelve.tools/badge2-dark.svg"
+                alt="Featured on Twelve Tools"
+                width="148"
+                height="40"
+              />
+            </a>
           </div>
         </div>
         {groups.map((g) => (
