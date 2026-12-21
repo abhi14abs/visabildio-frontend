@@ -8,6 +8,7 @@ export default function ImageFallbackGuard() {
     const handleImageError = (event: Event) => {
       const image = event.target;
       if (!(image instanceof HTMLImageElement) || image.dataset.fallbackApplied === "true") return;
+      if (image.dataset.noFallback === "true" || image.closest("footer")) return;
       const source = image.currentSrc || image.src;
       if (!/^https?:\/\//i.test(source)) return;
       image.dataset.fallbackApplied = "true";
