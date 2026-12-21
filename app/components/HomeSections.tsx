@@ -11,8 +11,8 @@ import "../home.css";
 
 const destinations = [
   { code: "US", country: "United States", detail: "2×2 in · Passport & DS-160 Visa", href: "/us-passport-photo-editor" },
-  { code: "EU", country: "Schengen Area", detail: "35×45 mm · All European Embassies", href: "/schengen-visa-photo-checker" },
-  { code: "IN", country: "India", detail: "51×51 mm & 35×35 mm · Passport, OCI & Visa", href: "/indian-passport-size-photo-maker" },
+  { code: "EU", country: "Schengen Area", detail: "35×45 mm · All European Embassies", href: "/schengen-visa-photo-editor" },
+  { code: "IN", country: "India", detail: "51×51 mm & 35×35 mm · Passport, OCI & Visa", href: "/india-passport-photo-editor" },
   { code: "UK", country: "United Kingdom", detail: "35×45 mm · HMPO Digital & Print", href: "/uk-passport-size-photo-maker" },
   { code: "CA", country: "Canada", detail: "50×70 mm · IRCC Passport & PR Card", href: "/ca/canada-passport-photo-requirements" },
   { code: "AU", country: "Australia", detail: "35×45 mm · Australian Passport & Visa", href: "/australian-passport-photo-checker" },

@@ -173,6 +173,31 @@ const nextConfig: NextConfig = {
         destination: "/us-passport-photo-editor",
         permanent: true,
       },
+      {
+        source: "/schengen-visa-photo-checker",
+        destination: "/schengen-visa-photo-editor",
+        permanent: true,
+      },
+      {
+        source: "/indian-passport-size-photo-maker",
+        destination: "/india-passport-photo-editor",
+        permanent: true,
+      },
+      {
+        source: "/de/passport-photo-checker",
+        destination: "/passport-photo-checker",
+        permanent: true,
+      },
+      {
+        source: "/de/passport-photo-sizes",
+        destination: "/passport-photo-sizes",
+        permanent: true,
+      },
+      {
+        source: "/de/passport-photo-print-template-generator",
+        destination: "/passport-photo-print-template-generator",
+        permanent: true,
+      },
     ]);
   },
 };
