@@ -100,18 +100,39 @@ export default async function SiteFooter() {
                 height="32"
               />
             </a>
-            <a
-              href="https://twelve.tools"
-              target="_blank"
-              rel="noopener noreferrer"
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: "10px",
+                flexWrap: "wrap",
+              }}
             >
-              <img
-                src="https://twelve.tools/badge2-dark.svg"
-                alt="Featured on Twelve Tools"
-                width="148"
-                height="40"
-              />
-            </a>
+              <a
+                href="https://twelve.tools"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="https://twelve.tools/badge2-dark.svg"
+                  alt="Featured on Twelve Tools"
+                  width="148"
+                  height="40"
+                />
+              </a>
+              <a
+                href="https://www.showmysites.com"
+                target="_blank"
+                rel="noopener"
+              >
+                <img
+                  src="https://www.showmysites.com/static/backlink/gray_border.webp"
+                  alt="ShowMySites Badge"
+                  width="200"
+                  height="60"
+                />
+              </a>
+            </div>
           </div>
         </div>
         {groups.map((g) => (
