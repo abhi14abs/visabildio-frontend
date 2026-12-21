@@ -3,8 +3,157 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import Logo from "./Logo";
 const groups = [
-  { label: "DIREKT STARTEN", links: [["Passbild erstellen", "/passport-photo-online"], ["35×45 mm Passbild", "/germany-passport-photo-editor"], ["Biometrie-Prüfer", "/passport-photo-checker"], ["Visum-Foto-Validator", "/visa-photo-validator"], ["Alle Fotoformate", "/passport-photo-sizes"], ["Druckvorlagen (4×6)", "/passport-photo-print-template-generator"]] },
-  { label: "BELIEBTE LÄNDER-GUIDES", links: [["Deutschland Passbild", "/germany-passport-photo-editor"], ["Schengen-Visum Foto", "/schengen-visa-photo-editor"], ["US-Reisepass & DS-160", "/us-passport-photo-editor"], ["UK Reisepass Foto", "/uk-passport-size-photo-maker"], ["Schweiz & Österreich", "/austria-passport-photo-editor"], ["Frankreich ANTS", "/france-passport-photo-editor"]] },
-  { label: "HILFE & RECHTLICHES", links: [["Passbild-Übersicht", "/passport-photos"], ["Visum-Übersicht", "/visa-photo"], ["Foto-Checkliste", "/passport-photo-checklist"], ["Ratgeber & Blog", "/blog"], ["Alle Tools & Sitemap", "/site-map"], ["Kontakt & Support", "/contact"]] },
+  {
+    label: "DIREKT STARTEN",
+    links: [
+      ["Passbild erstellen", "/passport-photo-online"],
+      ["35×45 mm Passbild", "/germany-passport-photo-editor"],
+      ["Biometrie-Prüfer", "/passport-photo-checker"],
+      ["Visum-Foto-Validator", "/visa-photo-validator"],
+      ["Alle Fotoformate", "/passport-photo-sizes"],
+      ["Druckvorlagen (4×6)", "/passport-photo-print-template-generator"],
+    ],
+  },
+  {
+    label: "BELIEBTE LÄNDER-GUIDES",
+    links: [
+      ["Deutschland Passbild", "/germany-passport-photo-editor"],
+      ["Schengen-Visum Foto", "/schengen-visa-photo-editor"],
+      ["US-Reisepass & DS-160", "/us-passport-photo-editor"],
+      ["UK Reisepass Foto", "/uk-passport-size-photo-maker"],
+      ["Schweiz & Österreich", "/austria-passport-photo-editor"],
+      ["Frankreich ANTS", "/france-passport-photo-editor"],
+    ],
+  },
+  {
+    label: "HILFE & RECHTLICHES",
+    links: [
+      ["Passbild-Übersicht", "/passport-photos"],
+      ["Visum-Übersicht", "/visa-photo"],
+      ["Foto-Checkliste", "/passport-photo-checklist"],
+      ["Ratgeber & Blog", "/blog"],
+      ["Alle Tools & Sitemap", "/site-map"],
+      ["Kontakt & Support", "/contact"],
+    ],
+  },
 ];
-export default async function SiteFooter() { return <footer className="site-footer"><div className="footer-support-banner"><div><strong>Fragen zum Passbild? Wir helfen Ihnen gerne.</strong><span>24/7 E-Mail-Support · Hilfe zu Format, Zahlung &amp; Download</span></div><Link href="/contact#contact-form">Kontakt aufnehmen <ArrowUpRight size={17} /></Link></div><div className="site-footer-inner"><div className="site-footer-brand"><Link prefetch={false} href="/" className="site-wordmark"><Logo size="md" variant="light" /></Link><p>Ein kleines Foto.<br />Weltweit akzeptiert.</p><a href="mailto:support@visabildio.de">support@visabildio.de <ArrowUpRight size={14} /></a><div style={{ marginTop: "14px", display: "flex", flexDirection: "column", gap: "10px", alignItems: "flex-start" }}><a href="https://findly.tools/visabildio?utm_source=visabildio&utm_medium=badge" target="_blank" rel="noopener noreferrer"><img src="https://findly.tools/badges/findly-tools-badge-dark.svg" alt="Featured on Findly.tools" width={175} height={55} loading="lazy" data-no-fallback="true" /></a><a href="https://dailypings.com/p/visabildio-de-biometrisches-passbild-visum" target="_blank" rel="noopener" title="Featured on DailyPings"><img src="https://dailypings.com/badge-light.svg" alt="Featured on DailyPings" width="179" height="32" /></a></div></div>{groups.map(g => <div key={g.label}><h2>{g.label}</h2>{g.links.map(([text, href]) => <Link prefetch={false} href={href} key={href}>{text}</Link>)}</div>)}</div><section id="all-photo-guides" className="footer-directory"><div className="footer-directory-heading"><div><h2>Alle Foto-Tools &amp; Länder-Guides entdecken</h2><p>Wählen Sie eine Kategorie für Ihr Land, Dokument oder Ihren nächsten Schritt.</p></div><Link prefetch={false} href="/site-map">Alle Seiten ansehen ↗</Link></div><PageDirectory /></section><div className="site-footer-bottom"><span>© {new Date().getFullYear()} visabildio.de · Unabhängiger Passbild-Service für Deutschland &amp; weltweit.</span><div><Link prefetch={false} href="/" hrefLang="de" lang="de">Deutsch</Link><Link prefetch={false} href="/en" hrefLang="en" lang="en">English</Link><Link prefetch={false} href="/fr" hrefLang="fr" lang="fr">Français</Link><Link prefetch={false} href="/privacy-policy">Datenschutz</Link><Link prefetch={false} href="/terms">AGB</Link><Link prefetch={false} href="/refund-policy">Widerruf</Link></div></div></footer>; }
+export default async function SiteFooter() {
+  return (
+    <footer className="site-footer">
+      <div className="footer-support-banner">
+        <div>
+          <strong>Fragen zum Passbild? Wir helfen Ihnen gerne.</strong>
+          <span>
+            24/7 E-Mail-Support · Hilfe zu Format, Zahlung &amp; Download
+          </span>
+        </div>
+        <Link href="/contact#contact-form">
+          Kontakt aufnehmen <ArrowUpRight size={17} />
+        </Link>
+      </div>
+      <div className="site-footer-inner">
+        <div className="site-footer-brand">
+          <Link prefetch={false} href="/" className="site-wordmark">
+            <Logo size="md" variant="light" />
+          </Link>
+          <p>
+            Ein kleines Foto.
+            <br />
+            Weltweit akzeptiert.
+          </p>
+          <a href="mailto:support@visabildio.de">
+            support@visabildio.de <ArrowUpRight size={14} />
+          </a>
+          <div
+            style={{
+              marginTop: "14px",
+              display: "flex",
+              flexDirection: "column",
+              gap: "10px",
+              alignItems: "flex-start",
+            }}
+          >
+            <a
+              href="https://findly.tools/visabildio?utm_source=visabildio&utm_medium=badge"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="https://findly.tools/badges/findly-tools-badge-dark.svg"
+                alt="Featured on Findly.tools"
+                width={175}
+                height={55}
+                loading="lazy"
+                data-no-fallback="true"
+              />
+            </a>
+            <a
+              href="https://dailypings.com/p/visabildio-de-biometrisches-passbild-visum"
+              target="_blank"
+              rel="noopener"
+              title="Featured on DailyPings"
+            >
+              <img
+                src="/api/dailypings-badge"
+                alt="Featured on DailyPings"
+                width="179"
+                height="32"
+              />
+            </a>
+          </div>
+        </div>
+        {groups.map((g) => (
+          <div key={g.label}>
+            <h2>{g.label}</h2>
+            {g.links.map(([text, href]) => (
+              <Link prefetch={false} href={href} key={href}>
+                {text}
+              </Link>
+            ))}
+          </div>
+        ))}
+      </div>
+      <section id="all-photo-guides" className="footer-directory">
+        <div className="footer-directory-heading">
+          <div>
+            <h2>Alle Foto-Tools &amp; Länder-Guides entdecken</h2>
+            <p>
+              Wählen Sie eine Kategorie für Ihr Land, Dokument oder Ihren
+              nächsten Schritt.
+            </p>
+          </div>
+          <Link prefetch={false} href="/site-map">
+            Alle Seiten ansehen ↗
+          </Link>
+        </div>
+        <PageDirectory />
+      </section>
+      <div className="site-footer-bottom">
+        <span>
+          © {new Date().getFullYear()} visabildio.de · Unabhängiger
+          Passbild-Service für Deutschland &amp; weltweit.
+        </span>
+        <div>
+          <Link prefetch={false} href="/" hrefLang="de" lang="de">
+            Deutsch
+          </Link>
+          <Link prefetch={false} href="/en" hrefLang="en" lang="en">
+            English
+          </Link>
+          <Link prefetch={false} href="/fr" hrefLang="fr" lang="fr">
+            Français
+          </Link>
+          <Link prefetch={false} href="/privacy-policy">
+            Datenschutz
+          </Link>
+          <Link prefetch={false} href="/terms">
+            AGB
+          </Link>
+          <Link prefetch={false} href="/refund-policy">
+            Widerruf
+          </Link>
+        </div>
+      </div>
+    </footer>
+  );
+}
