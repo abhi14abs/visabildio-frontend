@@ -143,6 +143,17 @@ export default async function SiteFooter() {
                   style={{ height: "54px", width: "auto" }}
                 />
               </a>
+              <a
+                href="https://soproduct.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="https://soproduct.com/badages-awards.svg"
+                  alt="Featured on So Product"
+                  style={{ height: "54px", width: "auto" }}
+                />
+              </a>
             </div>
           </div>
         </div>
