@@ -154,6 +154,18 @@ export default async function SiteFooter() {
                   style={{ height: "54px", width: "auto" }}
                 />
               </a>
+              <a
+                href="https://tools.cafe"
+                target="_blank"
+                rel="noopener"
+              >
+                <img
+                  src="https://tools.cafe/b/dark.svg"
+                  alt="Featured on tools.cafe"
+                  width="256"
+                  height="80"
+                />
+              </a>
             </div>
           </div>
         </div>
