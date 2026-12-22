@@ -64,110 +64,6 @@ export default async function SiteFooter() {
           <a href="mailto:support@visabildio.de">
             support@visabildio.de <ArrowUpRight size={14} />
           </a>
-          <div
-            style={{
-              marginTop: "14px",
-              display: "flex",
-              flexDirection: "column",
-              gap: "10px",
-              alignItems: "flex-start",
-            }}
-          >
-            <a
-              href="https://findly.tools/visabildio?utm_source=visabildio&utm_medium=badge"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <img
-                src="https://findly.tools/badges/findly-tools-badge-dark.svg"
-                alt="Featured on Findly.tools"
-                width={175}
-                height={55}
-                loading="lazy"
-                data-no-fallback="true"
-              />
-            </a>
-            <a
-              href="https://dailypings.com/p/visabildio-de-biometrisches-passbild-visum"
-              target="_blank"
-              rel="noopener"
-              title="Featured on DailyPings"
-            >
-              <img
-                src="/api/dailypings-badge"
-                alt="Featured on DailyPings"
-                width="179"
-                height="32"
-              />
-            </a>
-            <div
-              style={{
-                display: "flex",
-                alignItems: "center",
-                gap: "10px",
-                flexWrap: "wrap",
-              }}
-            >
-              <a
-                href="https://twelve.tools"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <img
-                  src="https://twelve.tools/badge2-dark.svg"
-                  alt="Featured on Twelve Tools"
-                  width="148"
-                  height="40"
-                />
-              </a>
-              <a
-                href="https://www.showmysites.com"
-                target="_blank"
-                rel="noopener"
-              >
-                <img
-                  src="https://www.showmysites.com/static/backlink/gray_border.webp"
-                  alt="ShowMySites Badge"
-                  width="200"
-                  height="60"
-                />
-              </a>
-              <a
-                href="https://theonestartup.com"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <img
-                  src="https://theonestartup.com/badages-awards.svg"
-                  alt="Featured on The One Startup"
-                  style={{ height: "54px", width: "auto" }}
-                />
-              </a>
-              <a
-                href="https://soproduct.com"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <img
-                  src="https://soproduct.com/badages-awards.svg"
-                  alt="Featured on So Product"
-                  style={{ height: "54px", width: "auto" }}
-                />
-              </a>
-              <a
-                href="https://tools.cafe"
-                target="_blank"
-                rel="noopener"
-              >
-                <img
-                  src="https://tools.cafe/b/dark.svg"
-                  alt="Featured on tools.cafe"
-                  width="256"
-                  height="80"
-                />
-              </a>
-            </div>
-          </div>
         </div>
         {groups.map((g) => (
           <div key={g.label}>
@@ -179,6 +75,137 @@ export default async function SiteFooter() {
             ))}
           </div>
         ))}
+      </div>
+      <div
+        style={{
+          maxWidth: "1240px",
+          margin: "28px auto 0",
+          padding: "0 24px",
+          display: "flex",
+          flexWrap: "wrap",
+          alignItems: "center",
+          gap: "16px",
+        }}
+      >
+        <a
+          href="https://findly.tools/visabildio?utm_source=visabildio&utm_medium=badge"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            src="https://findly.tools/badges/findly-tools-badge-dark.svg"
+            alt="Featured on Findly.tools"
+            width={175}
+            height={55}
+            loading="lazy"
+            data-no-fallback="true"
+          />
+        </a>
+        <a
+          href="https://dailypings.com/p/visabildio-de-biometrisches-passbild-visum"
+          target="_blank"
+          rel="noopener"
+          title="Featured on DailyPings"
+        >
+          <img
+            src="/api/dailypings-badge"
+            alt="Featured on DailyPings"
+            width="179"
+            height="32"
+          />
+        </a>
+        <a
+          href="https://twelve.tools"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            src="https://twelve.tools/badge2-dark.svg"
+            alt="Featured on Twelve Tools"
+            width="148"
+            height="40"
+          />
+        </a>
+        <a
+          href="https://www.showmysites.com"
+          target="_blank"
+          rel="noopener"
+        >
+          <img
+            src="https://www.showmysites.com/static/backlink/gray_border.webp"
+            alt="ShowMySites Badge"
+            width="200"
+            height="60"
+          />
+        </a>
+        <a
+          href="https://theonestartup.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            src="https://theonestartup.com/badages-awards.svg"
+            alt="Featured on The One Startup"
+            style={{ height: "54px", width: "auto" }}
+          />
+        </a>
+        <a
+          href="https://soproduct.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            src="https://soproduct.com/badages-awards.svg"
+            alt="Featured on So Product"
+            style={{ height: "54px", width: "auto" }}
+          />
+        </a>
+        <a
+          href="https://tools.cafe"
+          target="_blank"
+          rel="noopener"
+        >
+          <img
+            src="https://tools.cafe/b/dark.svg"
+            alt="Featured on tools.cafe"
+            width="256"
+            height="80"
+          />
+        </a>
+        <a
+          href="https://saascity.io"
+          target="_blank"
+          rel="noopener"
+        >
+          <img
+            src="https://saascity.io/badges/featured-dark.svg"
+            alt="Featured on SaaSCity"
+            width="150"
+            height="54"
+          />
+        </a>
+        <a
+          href="https://evershipped.com/p/visabildio-de?utm_source=evershipped_badge&utm_medium=badge&utm_campaign=light"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            src="https://evershipped.com/badge/visabildio-de.svg?variant=compact&theme=light"
+            alt="visabildio.de on Evershipped"
+            height="48"
+          />
+        </a>
+        <a
+          href="https://launchit.fast"
+          target="_blank"
+          rel="noopener"
+        >
+          <img
+            src="https://launchit.fast/img/launching.svg"
+            alt="Featured on LaunchIt"
+            style={{ height: "48px", width: "auto" }}
+          />
+        </a>
       </div>
       <section id="all-photo-guides" className="footer-directory">
         <div className="footer-directory-heading">
